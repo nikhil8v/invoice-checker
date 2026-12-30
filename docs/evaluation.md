@@ -68,3 +68,12 @@ One live run with `gemini-3.5-flash-lite` and prompt `read_v1` on 31 December 20
 
 The prompt was not changed after this run. A perfect score mostly shows that these invoices are easy to read, so it
 says little about harder ones. The test set is scored separately.
+
+`make test` replays these saved readings and fails if the results change.
+
+## Not done
+
+- **The 60 test invoices haven't been read by the model.** They are only used to test the checks with their true values.
+  There is no accuracy, false-alarm, speed or cost figure for them.
+- **Nobody outside the project has used the app.** No time saving is claimed.
+- **No real invoice has been tried.**

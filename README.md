@@ -9,27 +9,23 @@ Reads a supplier's invoice, compares it with what a small shop ordered, and send
 *A synthetic invoice in the demo. The shop ordered salt at ₹22.00 and was billed ₹24.00. The app shows the invoice, the
 values it read, the ordered price and the extra cost. A person decides.*
 
-> **Status: in progress.** The app and its demo work. Scoring on the test invoices and a trial with a person are still
-> to come.
-
 ## Results
 
-Every invoice in this repository is a **synthetic invoice**. The model is `gemini-3.5-flash-lite`.
+Every invoice here is a **synthetic invoice**. The readings are from one live run of `gemini-3.5-flash-lite` on 31
+December 2026.
 
-| Measure, on 60 synthetic test invoices | Result |
+| Measure | Result |
 |---|---|
-| Invoices with a mistake that were wrongly cleared | not measured yet |
-| Planted mistakes caught for the right reason | not measured yet |
-| Header values and lines read correctly | not measured yet |
-| False alarms | not measured yet |
-| Reading time and cost for each invoice | not measured yet |
+| Header values read correctly, 20 development invoices | 280 of 280 |
+| Lines with every value correct, same invoices | 94 of 94 |
+| Development invoices given the expected result, from upload to decision | 20 of 20 |
+| Checks alone, given the true values of all 80 invoices | 80 of 80 expected results |
+| Accuracy of the model on the 60 test invoices | not measured yet |
+| Trial with a shop owner | not measured yet |
 
-| Trial with a person | Result |
-|---|---|
-| Time and mistakes found, by hand and with the app | not measured yet |
-
-What has been checked so far, on the 20 synthetic invoices used for development, is in
-[docs/evaluation.md](docs/evaluation.md).
+**Read these with care.** The development invoices were used while building, are easy to read, and were made by the same
+person as the app. They show that the parts work together, not how accurate it would be on real invoices. `make test` repeats
+the first four rows from saved responses. Details are in [docs/evaluation.md](docs/evaluation.md).
 
 ## The problem
 
@@ -57,6 +53,8 @@ flowchart LR
 3. **Check.** Ordinary code finds the order, matches each item and runs eleven checks.
 4. **Clear or review.** The invoice is cleared if everything matches. Otherwise a person sees it with the reasons.
 5. **Decide.** The person corrects values, confirms item names, and approves or rejects. Every step is recorded.
+
+More diagrams, including the states and the tables, are in [docs/architecture.md](docs/architecture.md).
 
 ### Who does what
 
@@ -130,9 +128,12 @@ a photo and a failed reading. Their readings are recorded, and the failed one is
 | `make run` | Start the app with live Gemini reading |
 | `make check FILE="path/to/invoice.pdf"` | Read and check one invoice in the terminal. Nothing is saved |
 | `make samples` | Create the synthetic invoices again |
+| `make record` | Read the development invoices with Gemini again and save the responses. Needs a key |
 | `make test` | Run the tests. Starts the database first |
 | `make lint` | Run the code checks |
 | `make logs` | Show what the worker and API are doing |
+| `make backup` | Save the database and uploaded files in `storage/backups` |
+| `make restore FOLDER="..."` | Replace the app's data with a backup, after asking |
 | `make stop` | Stop the containers and keep the data |
 | `make reset` | Delete the app's local data, after asking |
 
@@ -151,7 +152,13 @@ All are optional for the demo and the tests.
 ```
 invoice-checker/
 ├── config/shop.yaml          # tolerances and shop details
-├── docs/                     # discovery and evaluation notes
+├── docs/
+│   ├── discovery.md          # the problem, assumptions and requirements
+│   ├── architecture.md       # diagrams of the system, states and tables
+│   ├── decisions.md          # choices, reasons and trade-offs
+│   ├── evaluation.md         # what was measured, and what wasn't
+│   ├── user-guide.md         # for the shop
+│   └── runbook.md            # what to do when something breaks
 ├── evals/
 │   ├── recordings/           # saved model responses
 │   ├── record.py             # reads sample invoices with Gemini and saves the responses
@@ -175,14 +182,39 @@ invoice-checker/
 │   ├── settings.py
 │   └── cli.py                # terminal commands
 ├── tests/                    # unit and integration tests
-├── tools/                    # makes the samples and runs the containers
+├── tools/                    # makes the samples, runs the containers, backs up and restores
 ├── web/app.py                # the web page
 ├── docker-compose.yml
 ├── Dockerfile
 └── Makefile
 ```
 
+## What went wrong, and what changed
+
+- **The order was hidden.** On the first review page, the ordered price was off the right edge of the table and the
+  invoice picture was too small to read. Handling the demo invoices in a browser showed it. The items table is now full
+  width, and blank margins are cut from the picture.
+- **The model corrected a spelling.** It read the printed "Chilli Powder" as "Chili Powder" in an early test. The prompt
+  now says not to correct spelling. It is also why a person must confirm each new item name.
+- **Saving was slow for an unexpected reason.** Tests with 60 invoices were slow, and the database was the obvious
+  suspect. A profile showed that queries were quick, but each batch insert waited about 44 ms however few rows it had.
+  Plain inserts fixed it.
+
+## Main decisions
+
+| Decision | Cost |
+|---|---|
+| Code does every check, not the model | Every rule is written by hand |
+| Values are confirmed in the PDF's own text, with no confidence score | Photos and scans always need a person |
+| Postgres is also the job queue | The worker asks for work every second |
+| Similar item names are only suggested | A person confirms each new name once |
+
+The reasons are in [docs/decisions.md](docs/decisions.md). For using the app, see the
+[guide for the shop](docs/user-guide.md) and the [runbook](docs/runbook.md).
+
 ## Limits
+
+- **Accuracy isn't proven.** The model hasn't been scored on the 60 test invoices or on any real one.
 
 - **Not deployed, and not ready for real invoices.** The free Gemini tier must not be sent real business documents.
 - **Not tax advice.** The app compares tax with the order and the printed rate. It doesn't know the legal rate.
@@ -192,7 +224,7 @@ invoice-checker/
 - **Deliveries aren't checked.** The app knows what was ordered and billed, but not what arrived.
 - **Scope.** English GST tax invoices in rupees, as PDF, JPEG or PNG, up to 5 pages. No handwriting or credit notes.
 
-Before real use it would need logins, backups, encryption, a way to delete old data, and a paid or local model whose
+**Next steps:** score the test set, then try it with a shop owner. Before real use it would need logins, backups, encryption, a way to delete old data, and a paid or local model whose
 terms allow business documents.
 
 ## Licence

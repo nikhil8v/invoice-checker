@@ -88,7 +88,7 @@ Nobody has answered these yet. Until someone does, we build on the assumption be
   ([CBIC invoice rules](https://cbic-gst.gov.in/gst-invoice-rules.html))
 - The fourth letter of a PAN shows the type of holder. The Income Tax Department lists P, C, H, F, A, T, B, L, J and
   G. `Z` is not one of them, so the GSTINs in this repository should not belong to a real business.
-  ([PAN tutorial](https://incometaxindia.gov.in/Tutorials/1.Permanent%20Account%20Number%20(PAN).pdf))
+  ([PAN tutorial](https://incometaxindia.gov.in/Tutorials/1.Permanent%20Account%20Number%20%28PAN%29.pdf))
 - Google's unpaid Gemini terms say: "Do not submit sensitive, confidential, or personal information to the Unpaid
   Services", and that human reviewers may read the input. Only synthetic invoices may be sent.
   ([terms](https://ai.google.dev/gemini-api/terms))

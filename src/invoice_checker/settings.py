@@ -19,6 +19,11 @@ def database_url() -> str:
     return os.getenv("DATABASE_URL") or DEFAULT_DATABASE_URL
 
 
+def storage_folder() -> Path:
+    """Where uploaded files are kept. Never committed."""
+    return Path(os.getenv("STORAGE_DIR") or ROOT / "storage" / "files")
+
+
 @dataclass(frozen=True)
 class Shop:
     name: str

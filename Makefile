@@ -1,5 +1,5 @@
 # Every command in one place. Needs uv, make, and Docker or Podman.
-.PHONY: setup demo run check samples test lint stop reset logs
+.PHONY: setup demo run check samples record test lint backup restore stop reset logs
 
 COMPOSE = uv run python tools/compose.py
 
@@ -29,6 +29,10 @@ check:
 samples:
 	uv run python tools/make_samples.py
 
+# Read the development invoices with Gemini again and save the responses. Needs a key
+record:
+	uv run python evals/record.py dev
+
 test:
 	$(COMPOSE) up -d db
 	uv run pytest
@@ -44,6 +48,14 @@ logs:
 # Stop the containers and keep the data
 stop:
 	$(COMPOSE) stop
+
+# Save the database and the uploaded files in storage/backups
+backup:
+	uv run python tools/backup.py backup
+
+# Replace the app's data with a backup, after asking: make restore FOLDER=storage/backups/...
+restore:
+	uv run python tools/backup.py restore "$(FOLDER)"
 
 # Delete the app's local data after asking
 reset:

@@ -12,3 +12,11 @@ __pycache__/
 
 # Raw answers from the Phase 0 proof run
 sample_data/proof/output/
+
+# Working notes and assistant files
+BUILD_PROMPT*.md
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.claude.json
+.mcp.json

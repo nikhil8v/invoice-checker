@@ -1,0 +1,14 @@
+# Secrets and private data
+.env
+private/
+storage/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Raw answers from the Phase 0 proof run
+sample_data/proof/output/

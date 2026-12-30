@@ -60,8 +60,12 @@ INVOICES = {
         "supplier": "Zentari Foods Distributors",
         "address": "Plot 7, Marigold Estate, Mysuru, Karnataka. Ph 00000 11122",
         "supplier_gstin": make_gstin("29", "XQVF", "3105", "K"),
-        "number": "ZFD/26-27/0418", "date": "05/11/2026", "order": "PO-2026-0117",
-        "buyer_gstin": BUYER_GSTIN, "interstate": False, "freight": None,
+        "number": "ZFD/26-27/0418",
+        "date": "05/11/2026",
+        "order": "PO-2026-0117",
+        "buyer_gstin": BUYER_GSTIN,
+        "interstate": False,
+        "freight": None,
         # item code, description, HSN, quantity, unit, price, discount %, tax rate %
         "lines": [
             ("ZF-101", "Toor Dal 1 kg pouch", "0713", "40", "PCS", "142.00", None, "5"),
@@ -74,8 +78,12 @@ INVOICES = {
         "supplier": "Brindavale Wholesale Traders",
         "address": "Godown 3-B, Old Mill Road, Hubballi, Karnataka. Ph 00000 33344",
         "supplier_gstin": make_gstin("29", "WXYB", "7716", "R"),
-        "number": "BWT-2627-001093", "date": "18-Nov-2026", "order": "PO-2026-0124",
-        "buyer_gstin": BUYER_GSTIN, "interstate": False, "freight": "350.00",
+        "number": "BWT-2627-001093",
+        "date": "18-Nov-2026",
+        "order": "PO-2026-0124",
+        "buyer_gstin": BUYER_GSTIN,
+        "interstate": False,
+        "freight": "350.00",
         "lines": [
             ("B0071", "BASMATI RICE PREM 5KG", "1006", "150", "BAG", "548.00", "4", "5"),
             ("B0085", "SONA MASOORI 25KG", "1006", "60", "BAG", "1325.00", "2.5", "0"),
@@ -92,9 +100,13 @@ INVOICES = {
         "supplier": "Pallavar Spice Mills",
         "address": "82 Tamarind Lane, Madurai, Tamil Nadu. Ph 00000 55566",
         "supplier_gstin": make_gstin("33", "VKJP", "9043", "D"),
-        "number": "PSM/1187", "date": "02.12.2026", "order": "PO-2026-0131",
+        "number": "PSM/1187",
+        "date": "02.12.2026",
+        "order": "PO-2026-0131",
         # The buyer's GSTIN is left off on purpose: the model must return null.
-        "buyer_gstin": None, "interstate": True, "freight": None,
+        "buyer_gstin": None,
+        "interstate": True,
+        "freight": None,
         "lines": [
             ("P-11", "Chilli Powder 500 g", "0904", "30", "PKT", "168.00", None, "5"),
             ("P-14", "Turmeric Powder 200 g", "0910", "50", "PKT", "58.50", None, "5"),
@@ -121,27 +133,39 @@ def work_out(invoice: dict) -> dict:
         taxable = (gross * (100 - Decimal(discount or 0)) / 100).quantize(paise, ROUND_HALF_UP)
         taxable_total += taxable
         tax_total += tax_on(taxable, Decimal(rate))
-        lines.append({
-            "item_code": code, "description": description, "hsn": hsn, "quantity": quantity,
-            "unit": unit, "unit_price": money(Decimal(price)),
-            "discount": f"{discount}%" if discount else None,
-            "taxable_amount": money(taxable), "tax_rate": f"{rate}%",
-        })
+        lines.append(
+            {
+                "item_code": code,
+                "description": description,
+                "hsn": hsn,
+                "quantity": quantity,
+                "unit": unit,
+                "unit_price": money(Decimal(price)),
+                "discount": f"{discount}%" if discount else None,
+                "taxable_amount": money(taxable),
+                "tax_rate": f"{rate}%",
+            }
+        )
     freight = Decimal(invoice["freight"] or 0)
     tax_total += tax_on(freight, Decimal(18))
     exact = taxable_total + freight + tax_total * parts
     total = exact.quantize(Decimal(1), ROUND_HALF_UP)
     tax = money(tax_total)
     return {
-        "supplier_name": invoice["supplier"], "supplier_gstin": invoice["supplier_gstin"],
-        "buyer_gstin": invoice["buyer_gstin"], "invoice_number": invoice["number"],
-        "invoice_date": invoice["date"], "order_number": invoice["order"],
+        "supplier_name": invoice["supplier"],
+        "supplier_gstin": invoice["supplier_gstin"],
+        "buyer_gstin": invoice["buyer_gstin"],
+        "invoice_number": invoice["number"],
+        "invoice_date": invoice["date"],
+        "order_number": invoice["order"],
         "taxable_total": money(taxable_total),
         "cgst_total": None if invoice["interstate"] else tax,
         "sgst_total": None if invoice["interstate"] else tax,
         "igst_total": tax if invoice["interstate"] else None,
         "other_charges": money(freight) if invoice["freight"] else None,
-        "round_off": money(total - exact), "grand_total": money(total), "lines": lines,
+        "round_off": money(total - exact),
+        "grand_total": money(total),
+        "lines": lines,
     }
 
 
@@ -161,41 +185,100 @@ def draw_pdf(name: str, invoice: dict, truth: dict, path: Path) -> None:
     if busy:
         details += "<br/>E-way Bill: 0000 1111 2222<br/>Vehicle: KA-00-XX-0000<br/>Due: 18-Dec-2026"
     header = Table([[Paragraph(buyer, normal), Paragraph(details, normal)]], colWidths=[105 * mm, 75 * mm])
-    header.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("BOX", (0, 0), (-1, -1), 0.5, colors.grey)]))
+    header.setStyle(
+        TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("BOX", (0, 0), (-1, -1), 0.5, colors.grey)])
+    )
 
     show_discount = any(line["discount"] for line in truth["lines"])
-    rows = [["#", "Code", "Description", "HSN", "Qty", "Unit", "Rate"]
-            + (["Disc"] if show_discount else []) + ["Taxable", "GST"]]
+    rows = [
+        ["#", "Code", "Description", "HSN", "Qty", "Unit", "Rate"]
+        + (["Disc"] if show_discount else [])
+        + ["Taxable", "GST"]
+    ]
     for number, line in enumerate(truth["lines"], 1):
-        rows.append([str(number), line["item_code"], line["description"], line["hsn"], line["quantity"],
-                     line["unit"], line["unit_price"]]
-                    + ([line["discount"] or ""] if show_discount else [])
-                    + [line["taxable_amount"], line["tax_rate"]])
+        rows.append(
+            [
+                str(number),
+                line["item_code"],
+                line["description"],
+                line["hsn"],
+                line["quantity"],
+                line["unit"],
+                line["unit_price"],
+            ]
+            + ([line["discount"] or ""] if show_discount else [])
+            + [line["taxable_amount"], line["tax_rate"]]
+        )
     items = Table(rows, repeatRows=1)
-    items.setStyle(TableStyle([
-        ("FONT", (0, 0), (-1, 0), "Helvetica-Bold"), ("FONTSIZE", (0, 0), (-1, -1), size),
-        ("ALIGN", (6, 0), (-1, -1), "RIGHT"), ("ALIGN", (4, 0), (4, -1), "RIGHT"),
-        ("GRID", (0, 0), (-1, -1), 0.4, colors.grey), ("BACKGROUND", (0, 0), (-1, 0), colors.whitesmoke),
-        ("TOPPADDING", (0, 0), (-1, -1), 1 if busy else 4), ("BOTTOMPADDING", (0, 0), (-1, -1), 1 if busy else 4),
-    ]))
-    labels = [("Taxable value", "taxable_total"), ("Freight (GST 18%)", "other_charges"), ("CGST", "cgst_total"),
-              ("SGST", "sgst_total"), ("IGST", "igst_total"), ("Round off", "round_off"),
-              ("GRAND TOTAL (Rs.)", "grand_total")]
-    totals = Table([[label, truth[key]] for label, key in labels if truth[key]], hAlign="RIGHT",
-                   colWidths=[45 * mm, 32 * mm])
-    totals.setStyle(TableStyle([
-        ("ALIGN", (1, 0), (1, -1), "RIGHT"), ("FONTSIZE", (0, 0), (-1, -1), size + 0.5),
-        ("FONT", (0, -1), (-1, -1), "Helvetica-Bold"), ("BOX", (0, 0), (-1, -1), 0.5, colors.grey),
-    ]))
-    story = [Paragraph("TAX INVOICE", STYLES["Heading4"]), Paragraph(truth["supplier_name"], title),
-             Paragraph(f"{invoice['address']}<br/>GSTIN: {truth['supplier_gstin']}", normal),
-             Spacer(1, 4 * mm), header, Spacer(1, 4 * mm), items, Spacer(1, 3 * mm), totals, Spacer(1, 6 * mm)]
+    items.setStyle(
+        TableStyle(
+            [
+                ("FONT", (0, 0), (-1, 0), "Helvetica-Bold"),
+                ("FONTSIZE", (0, 0), (-1, -1), size),
+                ("ALIGN", (6, 0), (-1, -1), "RIGHT"),
+                ("ALIGN", (4, 0), (4, -1), "RIGHT"),
+                ("GRID", (0, 0), (-1, -1), 0.4, colors.grey),
+                ("BACKGROUND", (0, 0), (-1, 0), colors.whitesmoke),
+                ("TOPPADDING", (0, 0), (-1, -1), 1 if busy else 4),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 1 if busy else 4),
+            ]
+        )
+    )
+    labels = [
+        ("Taxable value", "taxable_total"),
+        ("Freight (GST 18%)", "other_charges"),
+        ("CGST", "cgst_total"),
+        ("SGST", "sgst_total"),
+        ("IGST", "igst_total"),
+        ("Round off", "round_off"),
+        ("GRAND TOTAL (Rs.)", "grand_total"),
+    ]
+    totals = Table(
+        [[label, truth[key]] for label, key in labels if truth[key]],
+        hAlign="RIGHT",
+        colWidths=[45 * mm, 32 * mm],
+    )
+    totals.setStyle(
+        TableStyle(
+            [
+                ("ALIGN", (1, 0), (1, -1), "RIGHT"),
+                ("FONTSIZE", (0, 0), (-1, -1), size + 0.5),
+                ("FONT", (0, -1), (-1, -1), "Helvetica-Bold"),
+                ("BOX", (0, 0), (-1, -1), 0.5, colors.grey),
+            ]
+        )
+    )
+    story = [
+        Paragraph("TAX INVOICE", STYLES["Heading4"]),
+        Paragraph(truth["supplier_name"], title),
+        Paragraph(f"{invoice['address']}<br/>GSTIN: {truth['supplier_gstin']}", normal),
+        Spacer(1, 4 * mm),
+        header,
+        Spacer(1, 4 * mm),
+        items,
+        Spacer(1, 3 * mm),
+        totals,
+        Spacer(1, 6 * mm),
+    ]
     if busy:
-        story.append(Paragraph("Terms: 30 days. Interest 18% p.a. after due date. Previous balance Rs. 12,480.00 "
-                               "(not included above). Goods once sold are not taken back.", normal))
+        story.append(
+            Paragraph(
+                "Terms: 30 days. Interest 18% p.a. after due date. Previous balance Rs. 12,480.00 "
+                "(not included above). Goods once sold are not taken back.",
+                normal,
+            )
+        )
     story.append(Paragraph("SYNTHETIC SAMPLE - NOT A REAL INVOICE", normal))
-    SimpleDocTemplate(str(path), pagesize=A4, leftMargin=15 * mm, rightMargin=15 * mm, topMargin=12 * mm, bottomMargin=12 * mm,
-                      title="Synthetic invoice", invariant=1).build(story)
+    SimpleDocTemplate(
+        str(path),
+        pagesize=A4,
+        leftMargin=15 * mm,
+        rightMargin=15 * mm,
+        topMargin=12 * mm,
+        bottomMargin=12 * mm,
+        title="Synthetic invoice",
+        invariant=1,
+    ).build(story)
 
 
 def make_poor_photo(pdf_path: Path, jpg_path: Path) -> None:
@@ -205,8 +288,9 @@ def make_poor_photo(pdf_path: Path, jpg_path: Path) -> None:
     page = page.rotate(3.2, expand=True, fillcolor=(96, 78, 62), resample=Image.Resampling.BICUBIC)
     width, height = page.size
     corners = (-25, -35, 20, height + 45, width + 45, height + 10, width + 5, 15)
-    page = page.transform((width, height), Image.Transform.QUAD, corners, Image.Resampling.BICUBIC,
-                          fillcolor=(96, 78, 62))
+    page = page.transform(
+        (width, height), Image.Transform.QUAD, corners, Image.Resampling.BICUBIC, fillcolor=(96, 78, 62)
+    )
     pixels = np.asarray(page.filter(ImageFilter.GaussianBlur(2.1)), dtype=float)
     across, down = np.meshgrid(np.linspace(0, 1, width), np.linspace(0, 1, height))
     shadow = 0.95 - 0.5 / (1 + np.exp(-12 * (across * 0.8 + down * 0.5 - 0.85)))
@@ -224,7 +308,9 @@ def main() -> None:
         if name == "photo":
             make_poor_photo(pdf_path, OUT / "photo.jpg")
             pdf_path.unlink()
-        (OUT / f"{name}.truth.json").write_text(json.dumps(truth, indent=2) + "\n", encoding="utf-8", newline="\n")
+        (OUT / f"{name}.truth.json").write_text(
+            json.dumps(truth, indent=2) + "\n", encoding="utf-8", newline="\n"
+        )
         print(f"{name}: total {truth['grand_total']}, {len(truth['lines'])} lines")
 
 

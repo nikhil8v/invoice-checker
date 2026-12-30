@@ -112,7 +112,11 @@ def read(client: genai.Client, model: str, path: Path, mime_type: str):
     return client.interactions.create(
         model=model,
         input=[{"type": "text", "text": PROMPT}, {"type": kind, "data": data, "mime_type": mime_type}],
-        response_format={"type": "text", "mime_type": "application/json", "schema": Invoice.model_json_schema()},
+        response_format={
+            "type": "text",
+            "mime_type": "application/json",
+            "schema": Invoice.model_json_schema(),
+        },
         store=False,
         timeout=50,
     )
@@ -138,8 +142,10 @@ def check_one(client: genai.Client, model: str, name: str, mime_type: str) -> tu
     report = [f"{name}: {right} of {count} values correct, {seconds:.1f} s"]
     if result.usage:
         usage = result.usage
-        report.append(f"  tokens: {usage.total_input_tokens} in, {usage.total_output_tokens} out, "
-                      f"{usage.total_thought_tokens} thinking")
+        report.append(
+            f"  tokens: {usage.total_input_tokens} in, {usage.total_output_tokens} out, "
+            f"{usage.total_thought_tokens} thinking"
+        )
     return True, "\n".join(report + (problems or ["  no differences"]))
 
 

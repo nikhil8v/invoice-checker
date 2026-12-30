@@ -35,12 +35,14 @@ select = ["E", "F", "I", "B", "UP", "S608"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-q"
+pythonpath = ["."]
+addopts = "-q -n 4 --dist worksteal"  # four workers, each with its own database
 
 [dependency-groups]
 dev = [
     "numpy==2.6.0",
     "pytest==9.2.0",
+    "pytest-xdist==3.9.0",
     "reportlab==5.2.0",
     "ruff==0.17.8",
 ]

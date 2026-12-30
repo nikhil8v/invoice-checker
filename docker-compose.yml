@@ -1,6 +1,13 @@
 # Every port is bound to 127.0.0.1, because the app has no login.
 name: invoice-checker
 
+x-app: &app
+  image: localhost/invoice-checker:latest
+  restart: unless-stopped
+  depends_on:
+    db:
+      condition: service_healthy
+
 services:
   db:
     image: docker.io/library/postgres:18-alpine
@@ -17,5 +24,42 @@ services:
       interval: 2s
       retries: 30
 
+  api:
+    <<: *app
+    build: .
+    command: uvicorn invoice_checker.api:app --host 0.0.0.0 --port 8000
+    environment:
+      DATABASE_URL: postgresql://invoice:invoice@db:5432/invoice
+      READER: ${READER:-recorded}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - files:/app/storage/files
+
+  worker:
+    <<: *app
+    command: python -m invoice_checker.worker
+    environment:
+      DATABASE_URL: postgresql://invoice:invoice@db:5432/invoice
+      READER: ${READER:-recorded}
+      # Only the worker gets the key.
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      GEMINI_REQUESTS_PER_MINUTE: ${GEMINI_REQUESTS_PER_MINUTE:-10}
+    volumes:
+      - files:/app/storage/files
+
+  web:
+    <<: *app
+    command: streamlit run web/app.py --server.address 0.0.0.0 --server.port 8501
+    environment:
+      API_URL: http://api:8000
+      STREAMLIT_CLIENT_TOOLBAR_MODE: minimal
+      STREAMLIT_SERVER_HEADLESS: "true"
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+    ports:
+      - "127.0.0.1:8501:8501"
+
 volumes:
   db:
+  files:

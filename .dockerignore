@@ -1,0 +1,12 @@
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!config
+!sql
+!src
+!web
+!sample_data/orders
+!sample_data/invoices
+!evals/recordings
+**/__pycache__

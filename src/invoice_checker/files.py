@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pypdfium2 as pdfium
 import pypdfium2.raw as pdfium_c
-from PIL import Image
+from PIL import Image, ImageChops
 
 from invoice_checker.settings import storage_folder
 
@@ -118,6 +118,16 @@ def read_file(sha256: str) -> bytes:
     return file_path(sha256).read_bytes()
 
 
+def trim_margins(picture: Image.Image) -> Image.Image:
+    """Cut away blank white edges, so the printed part is large enough to read on the screen."""
+    blank = Image.new("RGB", picture.size, "white")
+    box = ImageChops.difference(picture, blank).getbbox()
+    if box is None:
+        return picture
+    left, top, right, bottom = box
+    return picture.crop((max(left - 30, 0), max(top - 30, 0), right + 30, bottom + 30))
+
+
 def page_image(sha256: str, page_number: int) -> bytes:
     """Return one page as a JPEG for the review screen. Pages count from 1."""
     content = read_file(sha256)
@@ -125,7 +135,7 @@ def page_image(sha256: str, page_number: int) -> bytes:
         with PDFIUM_LOCK:
             document = pdfium.PdfDocument(content)
             try:
-                picture = document[page_number - 1].render(scale=2).to_pil()
+                picture = trim_margins(document[page_number - 1].render(scale=2.5).to_pil().convert("RGB"))
             finally:
                 document.close()
     else:

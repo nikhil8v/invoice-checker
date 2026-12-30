@@ -126,6 +126,7 @@ def fill_demo() -> int:
 
 
 def main() -> int:
+    sys.stdout.reconfigure(encoding="utf-8")  # so a Windows terminal can print ₹
     parser = argparse.ArgumentParser(prog="invoice-checker")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("check", help="read and check one invoice").add_argument("file", type=Path)

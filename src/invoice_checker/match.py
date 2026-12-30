@@ -9,7 +9,7 @@ from difflib import SequenceMatcher
 from invoice_checker.normalise import Line, simplify_name
 from invoice_checker.orders import OrderLine
 
-SUGGEST_ABOVE = 0.4  # only decides what a person is shown, never what is accepted
+SUGGEST_ABOVE = 0.6  # only decides what a person is shown, never what is accepted
 
 
 def match_line(line: Line, order_lines: list[OrderLine], aliases: dict[str, str]) -> tuple[OrderLine, str] | None:

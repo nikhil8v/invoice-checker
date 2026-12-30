@@ -285,4 +285,13 @@ def review_reasons(connection: psycopg.Connection, invoice: dict, results: list[
     if invoice["unconfirmed"] and invoice["version"] == 1:
         names = ", ".join(name.replace("_", " ") for name in invoice["unconfirmed"])
         reasons.append(f"These weren't found in the PDF's own text, so check them: {names}.")
-    return [result.reason for result in results if not result.passed] + reasons
+    names = {
+        line["line_number"]: line["description"] for line in store.get_line_rows(connection, invoice["invoice_id"])
+    }
+    problems = []
+    for result in results:
+        if not result.passed:
+            name = names.get(result.line_number)
+            # The item check already names the item in its reason.
+            problems.append(f"{name}: {result.reason}" if name and result.check_name != "item" else result.reason)
+    return problems + reasons

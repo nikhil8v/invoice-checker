@@ -16,3 +16,6 @@ test:
 
 stop:
 	$(COMPOSE) stop
+
+samples:
+	uv run python tools/make_samples.py

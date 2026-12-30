@@ -24,6 +24,20 @@ def storage_folder() -> Path:
     return Path(os.getenv("STORAGE_DIR") or ROOT / "storage" / "files")
 
 
+def reader_mode() -> str:
+    """'live' reads with Gemini. 'recorded' replays saved responses and needs no key."""
+    return os.getenv("READER") or ("live" if os.getenv("GEMINI_API_KEY") else "recorded")
+
+
+def gemini_model() -> str:
+    return os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite"
+
+
+def requests_per_minute() -> float:
+    """Keep this below the limit shown for your project in Google AI Studio."""
+    return float(os.getenv("GEMINI_REQUESTS_PER_MINUTE") or 10)
+
+
 @dataclass(frozen=True)
 class Shop:
     name: str

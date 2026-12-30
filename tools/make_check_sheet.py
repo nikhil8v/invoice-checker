@@ -74,7 +74,8 @@ def section(answer: dict) -> str:
     <p><b>Planted mistake:</b> {cell(mistake["what"]) if mistake else "none, this invoice is correct"}.
     <b>Oddity:</b> {cell(answer["oddity"] or "none")}. <b>Expected:</b> {expected["state"]},
     failing {", ".join(expected["failed_checks"]) or "nothing"}. {cell(" ".join(expected["notes"]))}</p>
-    <div class="pair"><div>{images}</div><div><table>{header}</table><table>{lines}</table>{order_table(printed["order_number"])}</div></div></section>"""
+    <div class="pair"><div>{images}</div><div><table>{header}</table><table>{lines}</table>
+    {order_table(printed["order_number"])}</div></div></section>"""
 
 
 def main() -> None:

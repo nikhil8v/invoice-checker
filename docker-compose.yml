@@ -1,0 +1,21 @@
+# Every port is bound to 127.0.0.1, because the app has no login.
+name: invoice-checker
+
+services:
+  db:
+    image: docker.io/library/postgres:18-alpine
+    environment:
+      POSTGRES_USER: invoice
+      POSTGRES_PASSWORD: invoice   # local use only, not reachable from other computers
+      POSTGRES_DB: invoice
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - db:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U invoice"]
+      interval: 2s
+      retries: 30
+
+volumes:
+  db:

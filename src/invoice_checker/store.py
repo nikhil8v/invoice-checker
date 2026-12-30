@@ -330,3 +330,37 @@ def count_invalid_readings(connection: psycopg.Connection, invoice_id: int) -> i
         "SELECT count(*) AS n FROM readings WHERE invoice_id = %s AND error IS NOT NULL AND raw_output IS NOT NULL",
         (invoice_id,),
     ).fetchone()["n"]
+
+
+# Lists for the app
+
+
+def list_invoices(connection: psycopg.Connection, states: list[str] | None = None, search: str = "") -> list[dict]:
+    """Invoices, newest first. The search looks in the number, supplier, order and file name."""
+    return connection.execute(
+        """SELECT i.*, j.status AS job_status, j.attempts, j.run_after
+        FROM invoices i JOIN jobs j USING (invoice_id)
+        WHERE (%(states)s::text[] IS NULL OR i.state = ANY(%(states)s))
+          AND (%(search)s = '' OR strpos(lower(concat_ws(' ', i.invoice_number, i.supplier_name, i.order_number,
+                                                          i.file_name)), lower(%(search)s)) > 0)
+        ORDER BY i.invoice_id DESC LIMIT 500""",
+        {"states": states, "search": search.strip()},
+    ).fetchall()
+
+
+def list_accepted(connection: psycopg.Connection) -> list[dict]:
+    return connection.execute(
+        "SELECT * FROM invoices WHERE state = ANY(%s) ORDER BY invoice_id", (ACCEPTED_STATES,)
+    ).fetchall()
+
+
+def get_events(connection: psycopg.Connection, invoice_id: int) -> list[dict]:
+    return connection.execute(
+        "SELECT * FROM audit_log WHERE invoice_id = %s ORDER BY event_id", (invoice_id,)
+    ).fetchall()
+
+
+def last_reading(connection: psycopg.Connection, invoice_id: int) -> dict | None:
+    return connection.execute(
+        "SELECT * FROM readings WHERE invoice_id = %s ORDER BY reading_id DESC LIMIT 1", (invoice_id,)
+    ).fetchone()

@@ -272,3 +272,17 @@ def decide(
         raise NotAllowed("Write why you are rejecting it.")
     change_state(connection, invoice, decision, actor.strip(), reason or None)
     return None
+
+
+def review_reasons(connection: psycopg.Connection, invoice: dict, results: list[CheckResult]) -> list[str]:
+    """Why this invoice needs a person, in plain words."""
+    reasons = []
+    reading = store.last_reading(connection, invoice["invoice_id"])
+    if reading and reading["error"] and invoice["version"] == 1:
+        return [f"The invoice couldn't be read: {reading['error']}. Type the values in from the picture."]
+    if invoice["source_type"] != "digital_pdf":
+        reasons.append("This is a photo or scan, so compare each value with the picture.")
+    if invoice["unconfirmed"] and invoice["version"] == 1:
+        names = ", ".join(name.replace("_", " ") for name in invoice["unconfirmed"])
+        reasons.append(f"These weren't found in the PDF's own text, so check them: {names}.")
+    return [result.reason for result in results if not result.passed] + reasons

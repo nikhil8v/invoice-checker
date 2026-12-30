@@ -201,3 +201,26 @@ def unreadable_values(raw: dict, invoice: Invoice) -> list[str]:
             if (text or "").strip() and not understood:
                 names.append(f"line {line.line_number} {name}")
     return names
+
+
+def as_text(invoice: Invoice) -> dict:
+    """The opposite of normalise_invoice: the saved values as text for the review form."""
+
+    def text(name: str, value: object) -> str | None:
+        if value is None or isinstance(value, str):
+            return value
+        if isinstance(value, date):
+            return value.strftime("%d/%m/%Y")
+        if name.endswith("tax_rate"):
+            return f"{plain(value)}%"
+        return plain(value) if name == "quantity" else f"{value:f}"
+
+    values: dict = {name: text(name, getattr(invoice, name)) for name in HEADER_FIELDS}
+    values["lines"] = []
+    for line in invoice.lines:
+        row = {name: text(name, getattr(line, name)) for name in LINE_FIELDS if not name.startswith("discount")}
+        del row["line_number"]
+        percent = line.discount_percent
+        row["discount"] = f"{plain(percent)}%" if percent is not None else text("discount", line.discount_amount)
+        values["lines"].append(row)
+    return values

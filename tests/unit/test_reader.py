@@ -131,7 +131,7 @@ def test_a_recording_is_replayed_only_while_nothing_changed(tmp_path, monkeypatc
 
     with pytest.raises(CannotRead, match="no saved reading"):
         RecordedReader(tmp_path, "model-a").read(b"another file", "image/png")
-    with pytest.raises(OutdatedRecording, match="model changed.*make eval-live"):
+    with pytest.raises(OutdatedRecording, match="model changed.*make record"):
         RecordedReader(tmp_path, "model-b").read(b"file", "image/png")
     monkeypatch.setattr(reader, "PROMPT", "new prompt")
     with pytest.raises(OutdatedRecording, match="prompt changed"):

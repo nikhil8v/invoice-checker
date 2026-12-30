@@ -242,7 +242,7 @@ class RecordedReader:
         if changed:
             raise OutdatedRecording(
                 f"The {' and '.join(changed)} changed after this response was saved. "
-                "Run 'make eval-live' and commit the new recordings."
+                "Run 'make record' and commit the new recordings."
             )
         return Response(**record["response"] | {"recorded": True})
 

@@ -1,0 +1,61 @@
+{
+  "supplier_name": "Pallavar Spice Mills",
+  "supplier_gstin": "33VKJZP9043D1Z1",
+  "buyer_gstin": null,
+  "invoice_number": "PSM/1187",
+  "invoice_date": "02.12.2026",
+  "order_number": "PO-2026-0131",
+  "taxable_total": "14,811.00",
+  "cgst_total": null,
+  "sgst_total": null,
+  "igst_total": "740.55",
+  "other_charges": null,
+  "round_off": "0.45",
+  "grand_total": "15,552.00",
+  "lines": [
+    {
+      "item_code": "P-11",
+      "description": "Chilli Powder 500 g",
+      "hsn": "0904",
+      "quantity": "30",
+      "unit": "PKT",
+      "unit_price": "168.00",
+      "discount": null,
+      "taxable_amount": "5,040.00",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "P-14",
+      "description": "Turmeric Powder 200 g",
+      "hsn": "0910",
+      "quantity": "50",
+      "unit": "PKT",
+      "unit_price": "58.50",
+      "discount": null,
+      "taxable_amount": "2,925.00",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "P-23",
+      "description": "Coriander Seed 1 kg",
+      "hsn": "0909",
+      "quantity": "15",
+      "unit": "PKT",
+      "unit_price": "187.00",
+      "discount": null,
+      "taxable_amount": "2,805.00",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "P-31",
+      "description": "Black Pepper 100 g",
+      "hsn": "0904",
+      "quantity": "36",
+      "unit": "PKT",
+      "unit_price": "112.25",
+      "discount": null,
+      "taxable_amount": "4,041.00",
+      "tax_rate": "5%"
+    }
+  ]
+}

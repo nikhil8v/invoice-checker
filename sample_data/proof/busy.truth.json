@@ -1,0 +1,116 @@
+{
+  "supplier_name": "Brindavale Wholesale Traders",
+  "supplier_gstin": "29WXYZB7716R1Z5",
+  "buyer_gstin": "29QRTZK4821M1Z1",
+  "invoice_number": "BWT-2627-001093",
+  "invoice_date": "18-Nov-2026",
+  "order_number": "PO-2026-0124",
+  "taxable_total": "2,07,312.87",
+  "cgst_total": "4,216.55",
+  "sgst_total": "4,216.55",
+  "igst_total": null,
+  "other_charges": "350.00",
+  "round_off": "0.03",
+  "grand_total": "2,16,096.00",
+  "lines": [
+    {
+      "item_code": "B0071",
+      "description": "BASMATI RICE PREM 5KG",
+      "hsn": "1006",
+      "quantity": "150",
+      "unit": "BAG",
+      "unit_price": "548.00",
+      "discount": "4%",
+      "taxable_amount": "78,912.00",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "B0085",
+      "description": "SONA MASOORI 25KG",
+      "hsn": "1006",
+      "quantity": "60",
+      "unit": "BAG",
+      "unit_price": "1,325.00",
+      "discount": "2.5%",
+      "taxable_amount": "77,512.50",
+      "tax_rate": "0%"
+    },
+    {
+      "item_code": "B0112",
+      "description": "TEA DUST STRONG 500GM",
+      "hsn": "0902",
+      "quantity": "48",
+      "unit": "PKT",
+      "unit_price": "214.75",
+      "discount": null,
+      "taxable_amount": "10,308.00",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "B0113",
+      "description": "TEA DUST STRONG 250GM",
+      "hsn": "0902",
+      "quantity": "96",
+      "unit": "PKT",
+      "unit_price": "109.25",
+      "discount": null,
+      "taxable_amount": "10,488.00",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "B0240",
+      "description": "TOILET SOAP SANDAL 4X100GM",
+      "hsn": "3401",
+      "quantity": "72",
+      "unit": "PKT",
+      "unit_price": "138.00",
+      "discount": "7.5%",
+      "taxable_amount": "9,190.80",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "B0307",
+      "description": "FLOOR CLNR CITRUS 975ML",
+      "hsn": "3402",
+      "quantity": "36",
+      "unit": "BTL",
+      "unit_price": "168.40",
+      "discount": "10%",
+      "taxable_amount": "5,456.16",
+      "tax_rate": "18%"
+    },
+    {
+      "item_code": "B0308",
+      "description": "FLOOR CLNR PINE 975ML",
+      "hsn": "3402",
+      "quantity": "36",
+      "unit": "BTL",
+      "unit_price": "168.40",
+      "discount": "10%",
+      "taxable_amount": "5,456.16",
+      "tax_rate": "18%"
+    },
+    {
+      "item_code": "B0419",
+      "description": "AGARBATTI MOGRA 120 STK",
+      "hsn": "3307",
+      "quantity": "144",
+      "unit": "BOX",
+      "unit_price": "46.10",
+      "discount": "3%",
+      "taxable_amount": "6,439.25",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "B0555",
+      "description": "LED BULB 9W B22",
+      "hsn": "8539",
+      "quantity": "50",
+      "unit": "PCS",
+      "unit_price": "71.00",
+      "discount": null,
+      "taxable_amount": "3,550.00",
+      "tax_rate": "18%"
+    }
+  ]
+}

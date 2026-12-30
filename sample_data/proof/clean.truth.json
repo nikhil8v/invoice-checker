@@ -1,0 +1,61 @@
+{
+  "supplier_name": "Zentari Foods Distributors",
+  "supplier_gstin": "29XQVZF3105K1ZC",
+  "buyer_gstin": "29QRTZK4821M1Z1",
+  "invoice_number": "ZFD/26-27/0418",
+  "invoice_date": "05/11/2026",
+  "order_number": "PO-2026-0117",
+  "taxable_total": "13,972.00",
+  "cgst_total": "456.94",
+  "sgst_total": "456.94",
+  "igst_total": null,
+  "other_charges": null,
+  "round_off": "0.12",
+  "grand_total": "14,886.00",
+  "lines": [
+    {
+      "item_code": "ZF-101",
+      "description": "Toor Dal 1 kg pouch",
+      "hsn": "0713",
+      "quantity": "40",
+      "unit": "PCS",
+      "unit_price": "142.00",
+      "discount": null,
+      "taxable_amount": "5,680.00",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "ZF-118",
+      "description": "Sunflower Oil 1 L",
+      "hsn": "1512",
+      "quantity": "24",
+      "unit": "PCS",
+      "unit_price": "156.50",
+      "discount": null,
+      "taxable_amount": "3,756.00",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "ZF-204",
+      "description": "Glucose Biscuit 800 g",
+      "hsn": "1905",
+      "quantity": "60",
+      "unit": "PCS",
+      "unit_price": "48.00",
+      "discount": null,
+      "taxable_amount": "2,880.00",
+      "tax_rate": "5%"
+    },
+    {
+      "item_code": "ZF-330",
+      "description": "Washing Powder 1 kg",
+      "hsn": "3402",
+      "quantity": "18",
+      "unit": "PCS",
+      "unit_price": "92.00",
+      "discount": null,
+      "taxable_amount": "1,656.00",
+      "tax_rate": "18%"
+    }
+  ]
+}

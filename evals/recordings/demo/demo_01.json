@@ -1,0 +1,10 @@
+{
+  "fingerprint": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "f8796c8f1fa050357f70b6f41368265e5a7a96a37d9ea7cc2fa644b5d89f767c",
+    "schema": "82fa16790464766e6f798264c588ee1f6b7d8b034f4d003a0a3e5a7595d0ff56",
+    "file": "2f5880100782ea1af864fdea1878f1029c20c0ea3f57c541696626775e92add2"
+  },
+  "note": "Not a real response. It stands in for a service that didn't answer, so the demo can show a failed reading.",
+  "failure": "Gemini didn't answer after 5 tries (a made-up failure for this demo)"
+}

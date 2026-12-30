@@ -1,0 +1,6 @@
+order_number,supplier_name,supplier_gstin,order_date,status,item_code,supplier_item_code,description,quantity,unit,unit_price,tax_rate,pack_unit,piece_unit,pack_size
+PO-2026-0901,Zentari Foods Distributors,29XQVZF3105K1ZC,2026-11-01,open,SH-G06,GG-142,Moong dal 500 g,90,PCS,71.50,5,,,
+PO-2026-0901,Zentari Foods Distributors,29XQVZF3105K1ZC,2026-11-01,open,SH-G07,GG-149,Table salt 1 kg,54,PCS,22.00,0,,,
+PO-2026-0901,Zentari Foods Distributors,29XQVZF3105K1ZC,2026-11-01,open,SH-G08,GG-156,Sugar 5 kg,84,BAG,228.00,5,,,
+PO-2026-0901,Zentari Foods Distributors,29XQVZF3105K1ZC,2026-11-01,open,SH-G05,GG-135,Washing powder 1 kg,30,PCS,92.00,18,,,
+PO-2026-0901,Zentari Foods Distributors,29XQVZF3105K1ZC,2026-11-01,open,SH-G01,GG-107,Toor dal 1 kg,72,PCS,142.00,5,,,

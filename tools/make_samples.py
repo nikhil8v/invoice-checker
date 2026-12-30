@@ -134,6 +134,9 @@ TEST_CASES = [
     Case("drinks", "photo", mistake="bad GSTIN"),
 ]
 
+# One photo for the demo of a failed reading. Its saved "response" is a failure, so a person types the values.
+DEMO_CASES = [Case("grocery", "photo")]
+
 # Which check each mistake belongs to.
 CHECK_FOR = {
     "duplicate": "duplicate",
@@ -470,6 +473,7 @@ def make_set(name: str, cases: list[Case], first_order: int, first_day: date, se
 def main() -> None:
     drawing = make_set("dev", DEV_CASES, 200, date(2026, 4, 20), seed=11)
     drawing += make_set("test", TEST_CASES, 400, date(2026, 5, 10), seed=29)
+    drawing += make_set("demo", DEMO_CASES, 900, date(2026, 11, 2), seed=5)
     with ProcessPoolExecutor(max_workers=4) as pool:
         list(pool.map(draw, drawing))
     fingerprint = hashlib.sha256(b"".join(job[0].read_bytes() for job in drawing)).hexdigest()

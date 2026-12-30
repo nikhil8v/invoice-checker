@@ -9,6 +9,34 @@ Reads a supplier's invoice, compares it with what a small shop ordered, and send
 *A synthetic invoice in the demo. The shop ordered salt at ₹22.00 and was billed ₹24.00. The app shows the invoice, the
 values it read, the ordered price and the extra cost. A person decides.*
 
+## The problem
+
+A small Indian shop buys from several suppliers. Checking each invoice against its order by hand is slow, so
+overcharges, extra quantities and duplicate bills slip through. This app is for the owner or the accounts helper.
+
+No shop owner has been interviewed yet. The process, the costliest mistakes and the requirements are assumptions, and
+they are marked that way in [docs/discovery.md](docs/discovery.md).
+
+## Key features
+
+- Reads PDF, JPEG and PNG invoices into structured values with Gemini.
+- Runs eleven checks in plain code, including price, quantity, duplicate, GST and total.
+- Clears an invoice only when every check passes. Anything doubtful goes to a person, with the reasons.
+- Records every step in an audit log that refuses changes and deletions.
+- Processes uploads in the background through a job queue in Postgres.
+- Runs a demo from recorded readings, with no API key.
+
+## Technology stack
+
+| Area | Tools |
+|---|---|
+| Language | Python 3.14, SQL |
+| API and web page | FastAPI, Pydantic, Streamlit |
+| Database and job queue | PostgreSQL |
+| Model | Gemini API |
+| PDFs and images | pypdfium2, Pillow |
+| Quality and packaging | pytest, Ruff, GitHub Actions, uv, Docker Compose |
+
 ## Results
 
 Every invoice here is a **synthetic invoice**. The readings are from one live run of `gemini-3.5-flash-lite` on 31
@@ -26,14 +54,6 @@ December 2026.
 **Read these with care.** The development invoices were used while building, are easy to read, and were made by the same
 person as the app. They show that the parts work together, not how accurate it would be on real invoices. `make test` repeats
 the first four rows from saved responses. Details are in [docs/evaluation.md](docs/evaluation.md).
-
-## The problem
-
-A small Indian shop buys from several suppliers. Checking each invoice against its order by hand is slow, so
-overcharges, extra quantities and duplicate bills slip through. This app is for the owner or the accounts helper.
-
-No shop owner has been interviewed yet. The process, the costliest mistakes and the requirements are assumptions, and
-they are marked that way in [docs/discovery.md](docs/discovery.md).
 
 ## How it works
 
@@ -147,6 +167,12 @@ All are optional for the demo and the tests.
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | The model that reads invoices |
 | `GEMINI_REQUESTS_PER_MINUTE` | `10` | The app's own speed limit |
 
+## Testing
+
+`make test` starts the database and runs 203 unit and integration tests. They cover the eleven checks, the upload limits,
+the job queue, the audit log and the full path from upload to decision. Saved model responses are replayed, so no key is
+needed. GitHub Actions runs the code checks and tests on every pull request and every push to `main`.
+
 ## Folder structure
 
 ```
@@ -215,7 +241,6 @@ The reasons are in [docs/decisions.md](docs/decisions.md). For using the app, se
 ## Limits
 
 - **Accuracy isn't proven.** The model hasn't been scored on the 60 test invoices or on any real one.
-
 - **Not deployed, and not ready for real invoices.** The free Gemini tier must not be sent real business documents.
 - **Not tax advice.** The app compares tax with the order and the printed rate. It doesn't know the legal rate.
 - **No login.** The reviewer's name is typed in, so it shows who claimed to act and doesn't prove it. The app only
@@ -224,8 +249,12 @@ The reasons are in [docs/decisions.md](docs/decisions.md). For using the app, se
 - **Deliveries aren't checked.** The app knows what was ordered and billed, but not what arrived.
 - **Scope.** English GST tax invoices in rupees, as PDF, JPEG or PNG, up to 5 pages. No handwriting or credit notes.
 
-**Next steps:** score the test set, then try it with a shop owner. Before real use it would need logins, backups, encryption, a way to delete old data, and a paid or local model whose
-terms allow business documents.
+## Future improvements
+
+1. Score the model on the 60 test invoices and publish the result.
+2. Try the app with a shop owner and correct the assumptions.
+3. Before real use: logins, scheduled and encrypted backups, a way to delete old data, and a paid or local model whose
+   terms allow business documents.
 
 ## Licence
 

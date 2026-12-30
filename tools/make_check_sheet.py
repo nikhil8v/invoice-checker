@@ -5,6 +5,7 @@ Then open storage/check-sheet.html. The storage folder is not committed.
 """
 
 import base64
+import csv
 import html
 import io
 import json
@@ -46,6 +47,21 @@ def cell(value: object) -> str:
     return "<i>not printed</i>" if value is None else html.escape(str(value))
 
 
+def order_table(number: str | None) -> str:
+    """The order lines, so that prices and quantities can be compared."""
+    with (SAMPLES / "orders/test_orders.csv").open(encoding="utf-8", newline="") as file:
+        rows = [row for row in csv.DictReader(file) if row["order_number"] == number]
+    if not rows:
+        return "<p>No order with this number.</p>"
+    names = ["supplier_item_code", "description", "quantity", "unit", "unit_price", "tax_rate", "pack_size"]
+    table = "<tr>" + "".join(f"<th>{name}" for name in names)
+    for row in rows:
+        table += "<tr>" + "".join(f"<td>{cell(row[name])}" for name in names)
+    first = rows[0]
+    return f"""<p><b>Order {cell(number)}</b>, {first["status"]}, {cell(first["supplier_name"])},
+    {first["supplier_gstin"]}</p><table>{table}</table>"""
+
+
 def section(answer: dict) -> str:
     printed, mistake, expected = answer["printed"], answer["mistake"], answer["expected"]
     header = "".join(f"<tr><th>{key}<td>{cell(value)}" for key, value in printed.items() if key != "lines")
@@ -58,7 +74,7 @@ def section(answer: dict) -> str:
     <p><b>Planted mistake:</b> {cell(mistake["what"]) if mistake else "none, this invoice is correct"}.
     <b>Oddity:</b> {cell(answer["oddity"] or "none")}. <b>Expected:</b> {expected["state"]},
     failing {", ".join(expected["failed_checks"]) or "nothing"}. {cell(" ".join(expected["notes"]))}</p>
-    <div class="pair"><div>{images}</div><div><table>{header}</table><table>{lines}</table></div></div></section>"""
+    <div class="pair"><div>{images}</div><div><table>{header}</table><table>{lines}</table>{order_table(printed["order_number"])}</div></div></section>"""
 
 
 def main() -> None:

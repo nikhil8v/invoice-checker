@@ -33,6 +33,9 @@ Open **Review queue**. The largest money difference is at the top, with the reas
 
 **The app read something wrongly?** Type the right value and press **Save corrections and check again**.
 
+**The invoice couldn't be read at all?** Type the values in from the picture. In the items table, Tab moves to the next
+box, and clicking the empty last row adds an item. Then save, and the app checks what you typed.
+
 **It asks which item something is?** Choose the item from your order and press **Yes, it's this item**. It remembers the
 name for next time. If you didn't order it, leave it empty.
 

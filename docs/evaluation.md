@@ -48,5 +48,10 @@ generated photos are cleaner than many real ones.
 
 | What | Status |
 |---|---|
-| 15 test invoices compared with their recorded answers | Not done yet |
-| 5 generated images replaced with phone photos | Not done yet |
+| 15 test invoices compared with their recorded answers | Done by the project owner on 31 December 2026. All 15 matched |
+| 5 generated images replaced with phone photos | Not done. All 20 images are generated |
+
+## Phase 3: the checks, without a model
+
+Given the true values, all 80 invoices got their expected result: the right state and exactly the right failing checks.
+This tests the rules, not the reading. It is repeated on every test run.

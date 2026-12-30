@@ -15,3 +15,38 @@ measure of accuracy.
 
 The photo leaves out the buyer's GSTIN on purpose, and the model correctly returned nothing for it. The one error
 was a "corrected" spelling, although the prompt asks for text exactly as printed.
+
+## Phase 2: the sample invoices
+
+Everything is synthetic: business names, addresses, phone numbers, GSTINs and prices. `tools/make_samples.py` made the
+files and shares no code with the app. The finished files are committed, because making them again can change their
+bytes.
+
+| | Development | Test |
+|---|---|---|
+| Used for | Tuning the prompt and the checks | Scoring only |
+| Invoices | 20 | 60 |
+| Digital PDFs / images | 13 / 7 | 40 / 20 |
+| Correct / with one planted mistake | 9 / 11 | 30 / 30 |
+| Layouts | 4 | 6, of which 2 are never seen in development |
+| Expected to be cleared | 6 | 18 |
+
+- Images are generated from the PDFs with tilt, perspective, shadow, blur, noise and JPEG compression.
+- Every check has at least 2 planted mistakes in the test set.
+- Correct invoices include harmless oddities: rounding by line, an unrounded total, partial deliveries, pack
+  conversions, units spelled differently, item names worded differently, two pages, the same number in two financial
+  years, and text that tries to instruct the app.
+- Invoices are processed in file-name order from an empty database. Duplicates and partial deliveries depend on what
+  came before.
+- `sample_data/orders/*_confirmed_names.csv` holds supplier wordings that a person is taken to have confirmed earlier.
+- A correct invoice can still be expected to go to a person, because it is a photo or has an unconfirmed name.
+
+**Known limits of this set.** The same author wrote the invoices and the app, each mistake is planted alone, and
+generated photos are cleaner than many real ones.
+
+### Checked by a person
+
+| What | Status |
+|---|---|
+| 15 test invoices compared with their recorded answers | Not done yet |
+| 5 generated images replaced with phone photos | Not done yet |

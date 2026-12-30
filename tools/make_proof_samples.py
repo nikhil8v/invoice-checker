@@ -185,9 +185,7 @@ def draw_pdf(name: str, invoice: dict, truth: dict, path: Path) -> None:
     if busy:
         details += "<br/>E-way Bill: 0000 1111 2222<br/>Vehicle: KA-00-XX-0000<br/>Due: 18-Dec-2026"
     header = Table([[Paragraph(buyer, normal), Paragraph(details, normal)]], colWidths=[105 * mm, 75 * mm])
-    header.setStyle(
-        TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("BOX", (0, 0), (-1, -1), 0.5, colors.grey)])
-    )
+    header.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("BOX", (0, 0), (-1, -1), 0.5, colors.grey)]))
 
     show_discount = any(line["discount"] for line in truth["lines"])
     rows = [
@@ -308,9 +306,7 @@ def main() -> None:
         if name == "photo":
             make_poor_photo(pdf_path, OUT / "photo.jpg")
             pdf_path.unlink()
-        (OUT / f"{name}.truth.json").write_text(
-            json.dumps(truth, indent=2) + "\n", encoding="utf-8", newline="\n"
-        )
+        (OUT / f"{name}.truth.json").write_text(json.dumps(truth, indent=2) + "\n", encoding="utf-8", newline="\n")
         print(f"{name}: total {truth['grand_total']}, {len(truth['lines'])} lines")
 
 

@@ -1,0 +1,37 @@
+"""Settings from the environment and config/shop.yaml."""
+
+import os
+from dataclasses import dataclass
+from decimal import Decimal
+from pathlib import Path
+
+import yaml
+from dotenv import load_dotenv
+
+ROOT = Path(__file__).resolve().parents[2]
+load_dotenv(ROOT / ".env")
+
+# Port 5433, so it doesn't clash with a Postgres already using 5432. Local use only.
+DEFAULT_DATABASE_URL = "postgresql://invoice:invoice@127.0.0.1:5433/invoice"
+
+
+def database_url() -> str:
+    return os.getenv("DATABASE_URL") or DEFAULT_DATABASE_URL
+
+
+@dataclass(frozen=True)
+class Shop:
+    name: str
+    gstin: str
+    timezone: str
+    line_tolerance: Decimal
+    invoice_tolerance: Decimal
+
+
+def load_shop(path: Path = ROOT / "config" / "shop.yaml") -> Shop:
+    config = yaml.safe_load(path.read_text(encoding="utf-8"))
+    return Shop(
+        **config["shop"],
+        line_tolerance=Decimal(config["tolerances"]["line"]),
+        invoice_tolerance=Decimal(config["tolerances"]["invoice"]),
+    )

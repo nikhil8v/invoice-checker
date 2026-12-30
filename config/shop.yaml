@@ -1,0 +1,12 @@
+# Shop details and tolerances. Amounts are text in quotes so they stay exact.
+
+shop:
+  name: Kaveri Corner Provision Store
+  gstin: 29QRTZK4821M1Z1   # synthetic
+  timezone: Asia/Kolkata
+
+tolerances:
+  # Rupees. Suppliers round each line to paise, so a line may differ by a few paise.
+  line: "0.05"
+  # Rupees. Tax may be rounded by line or by invoice, and the total to the rupee.
+  invoice: "1.00"

@@ -1,0 +1,17 @@
+{
+  "fingerprint": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "f8796c8f1fa050357f70b6f41368265e5a7a96a37d9ea7cc2fa644b5d89f767c",
+    "schema": "82fa16790464766e6f798264c588ee1f6b7d8b034f4d003a0a3e5a7595d0ff56",
+    "file": "66e011daf1959278fc9b6ddebb2d69407513f4cf6b4dbe6b08c0ca6e2099d825"
+  },
+  "recorded_on": "2026-12-31",
+  "response": {
+    "raw_output": "{\n  \"supplier_name\": \"Pallavar Spice Mills\",\n  \"supplier_gstin\": \"33VKJZP9043D1Z1\",\n  \"buyer_gstin\": \"29QRTZK4821M1Z1\",\n  \"invoice_number\": \"PSM/0408\",\n  \"invoice_date\": \"22/05/2026\",\n  \"order_number\": \"PO-2026-0216\",\n  \"taxable_total\": \"31,501.50\",\n  \"cgst_total\": null,\n  \"sgst_total\": null,\n  \"igst_total\": \"1,575.08\",\n  \"other_charges\": null,\n  \"other_charges_tax_rate\": null,\n  \"round_off\": \"0.42\",\n  \"grand_total\": \"33,077.00\",\n  \"lines\": [\n    {\n      \"item_code\": \"SS-135\",\n      \"description\": \"Cumin Seed 200 g\",\n      \"hsn\": \"0909\",\n      \"quantity\": \"54\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"96.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"5,184.00\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": \"SS-114\",\n      \"description\": \"Turmeric Powder 200 g\",\n      \"hsn\": \"0910\",\n      \"quantity\": \"60\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"58.50\",\n      \"discount\": null,\n      \"taxable_amount\": \"3,510.00\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": \"SS-107\",\n      \"description\": \"Chilli Powder 500 g\",\n      \"hsn\": \"0904\",\n      \"quantity\": \"72\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"168.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"12,096.00\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": \"SS-142\",\n      \"description\": \"Mustard Seed 500 g\",\n      \"hsn\": \"1207\",\n      \"quantity\": \"90\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"64.75\",\n      \"discount\": null,\n      \"taxable_amount\": \"5,827.50\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": \"SS-149\",\n      \"description\": \"Garam Masala 100 g\",\n      \"hsn\": \"0910\",\n      \"quantity\": \"66\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"74.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"4,884.00\",\n      \"tax_rate\": \"5%\"\n    }\n  ]\n}",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 1370,
+    "output_tokens": 809,
+    "duration_ms": 2325,
+    "recorded": false
+  }
+}

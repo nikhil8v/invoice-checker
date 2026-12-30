@@ -1,0 +1,17 @@
+{
+  "fingerprint": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "f8796c8f1fa050357f70b6f41368265e5a7a96a37d9ea7cc2fa644b5d89f767c",
+    "schema": "82fa16790464766e6f798264c588ee1f6b7d8b034f4d003a0a3e5a7595d0ff56",
+    "file": "5d648a12382547451f9185965ac36f4261a323a9edff3eee92fd8bc8f492bced"
+  },
+  "recorded_on": "2026-12-31",
+  "response": {
+    "raw_output": "{\n  \"supplier_name\": \"Neerfall Beverages\",\n  \"supplier_gstin\": \"29NRXZN6402C1ZL\",\n  \"buyer_gstin\": \"29QRTZK4821M1Z1\",\n  \"invoice_number\": \"NB-0447\",\n  \"invoice_date\": \"28.05.2026\",\n  \"order_number\": \"PO-2026-9990\",\n  \"taxable_total\": \"11,631.00\",\n  \"cgst_total\": \"735.38\",\n  \"sgst_total\": \"735.38\",\n  \"igst_total\": null,\n  \"other_charges\": \"180.00\",\n  \"other_charges_tax_rate\": \"18%\",\n  \"round_off\": \"0.24\",\n  \"grand_total\": \"13,282.00\",\n  \"lines\": [\n    {\n      \"item_code\": \"DD-107\",\n      \"description\": \"Mango Fruit Drink 1L\",\n      \"hsn\": \"2202\",\n      \"quantity\": \"12\",\n      \"unit\": \"BTL\",\n      \"unit_price\": \"62.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"744.00\",\n      \"tax_rate\": \"5.00\"\n    },\n    {\n      \"item_code\": \"DD-142\",\n      \"description\": \"Cold Coffee 180ml\",\n      \"hsn\": \"2202\",\n      \"quantity\": \"12\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"32.50\",\n      \"discount\": null,\n      \"taxable_amount\": \"390.00\",\n      \"tax_rate\": \"5.00\"\n    },\n    {\n      \"item_code\": \"DD-128\",\n      \"description\": \"Orange Squash 700ml\",\n      \"hsn\": \"2106\",\n      \"quantity\": \"66\",\n      \"unit\": \"BTL\",\n      \"unit_price\": \"118.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"7,788.00\",\n      \"tax_rate\": \"5.00\"\n    },\n    {\n      \"item_code\": \"DD-114\",\n      \"description\": \"Lemon Soda 750ml\",\n      \"hsn\": \"2202\",\n      \"quantity\": \"72\",\n      \"unit\": \"BTL\",\n      \"unit_price\": \"34.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"2,448.00\",\n      \"tax_rate\": \"40.00\"\n    },\n    {\n      \"item_code\": \"DD-121\",\n      \"description\": \"Packaged Water 1L\",\n      \"hsn\": \"2201\",\n      \"quantity\": \"18\",\n      \"unit\": \"BTL\",\n      \"unit_price\": \"14.50\",\n      \"discount\": null,\n      \"taxable_amount\": \"261.00\",\n      \"tax_rate\": \"5.00\"\n    }\n  ]\n}",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 1370,
+    "output_tokens": 819,
+    "duration_ms": 3301,
+    "recorded": false
+  }
+}

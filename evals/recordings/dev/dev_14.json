@@ -1,0 +1,17 @@
+{
+  "fingerprint": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "f8796c8f1fa050357f70b6f41368265e5a7a96a37d9ea7cc2fa644b5d89f767c",
+    "schema": "82fa16790464766e6f798264c588ee1f6b7d8b034f4d003a0a3e5a7595d0ff56",
+    "file": "b06bb6d91292494895f8a1f490ed8a532f07d5e93650d0242f04b9dc775e97bf"
+  },
+  "recorded_on": "2026-12-31",
+  "response": {
+    "raw_output": "{\n  \"supplier_name\": \"Stonequill Home Supplies\",\n  \"supplier_gstin\": \"29SQHZS5583A1ZH\",\n  \"buyer_gstin\": \"29QRTZK4821M1Z1\",\n  \"invoice_number\": \"SHS/2026/0382\",\n  \"invoice_date\": \"18.05.2026\",\n  \"order_number\": \"PO-2026-0214\",\n  \"taxable_total\": \"11,808.00\",\n  \"cgst_total\": \"1,062.72\",\n  \"sgst_total\": \"1,062.72\",\n  \"igst_total\": null,\n  \"other_charges\": null,\n  \"other_charges_tax_rate\": null,\n  \"round_off\": \"-0.44\",\n  \"grand_total\": \"13,933.00\",\n  \"lines\": [\n    {\n      \"item_code\": \"HH-289\",\n      \"description\": \"Storage tin medium\",\n      \"hsn\": \"7310\",\n      \"quantity\": \"72\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"130.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"9,360.00\",\n      \"tax_rate\": \"18.00\"\n    },\n    {\n      \"item_code\": \"HH-128\",\n      \"description\": \"Steel hook extra large\",\n      \"hsn\": \"7326\",\n      \"quantity\": \"12\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"39.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"468.00\",\n      \"tax_rate\": \"18.00\"\n    },\n    {\n      \"item_code\": \"HH-149\",\n      \"description\": \"Plastic mug medium\",\n      \"hsn\": \"3924\",\n      \"quantity\": \"60\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"33.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"1,980.00\",\n      \"tax_rate\": \"18.00\"\n    }\n  ]\n}",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 810,
+    "output_tokens": 585,
+    "duration_ms": 1693,
+    "recorded": false
+  }
+}

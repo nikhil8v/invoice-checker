@@ -55,3 +55,16 @@ generated photos are cleaner than many real ones.
 
 Given the true values, all 80 invoices got their expected result: the right state and exactly the right failing checks.
 This tests the rules, not the reading. It is repeated on every test run.
+
+## Phase 4: reading the development invoices
+
+One live run with `gemini-3.5-flash-lite` and prompt `read_v1` on 31 December 2026. All 20 answers were valid.
+
+| Measure | Result |
+|---|---|
+| Header values read correctly | 280 of 280 |
+| Lines with every value correct | 94 of 94 |
+| Invoices given the expected result | 20 of 20 |
+
+The prompt was not changed after this run. A perfect score mostly shows that these invoices are easy to read, so it
+says little about harder ones. The test set is scored separately.

@@ -1,0 +1,17 @@
+{
+  "fingerprint": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "f8796c8f1fa050357f70b6f41368265e5a7a96a37d9ea7cc2fa644b5d89f767c",
+    "schema": "82fa16790464766e6f798264c588ee1f6b7d8b034f4d003a0a3e5a7595d0ff56",
+    "file": "7562d53bcfd4a434dd89174f815169f6748167f85989176e8b7cea38d94aec24"
+  },
+  "recorded_on": "2026-12-31",
+  "response": {
+    "raw_output": "{\n  \"supplier_name\": \"Brindavale Wholesale Traders\",\n  \"supplier_gstin\": \"29WXYZB7716R1Z5\",\n  \"buyer_gstin\": \"29QRTZK4821M1Z1\",\n  \"invoice_number\": \"BWT-2627-0304\",\n  \"invoice_date\": \"06-May-2026\",\n  \"order_number\": \"PO-2026-0208\",\n  \"taxable_total\": \"59,498.99\",\n  \"cgst_total\": \"1,110.61\",\n  \"sgst_total\": \"1,110.61\",\n  \"igst_total\": null,\n  \"other_charges\": \"350.00\",\n  \"other_charges_tax_rate\": \"18%\",\n  \"round_off\": \"-0.21\",\n  \"grand_total\": \"62,070.00\",\n  \"lines\": [\n    {\n      \"item_code\": \"WW-163\",\n      \"description\": \"LED BULB 9W B22\",\n      \"hsn\": \"8539\",\n      \"quantity\": \"18\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"71.00\",\n      \"discount\": \"2.5%\",\n      \"taxable_amount\": \"1,246.05\",\n      \"tax_rate\": \"18%\"\n    },\n    {\n      \"item_code\": \"WW-128\",\n      \"description\": \"TEA DUST STRONG 250GM\",\n      \"hsn\": \"0902\",\n      \"quantity\": \"48\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"109.25\",\n      \"discount\": null,\n      \"taxable_amount\": \"5,244.00\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": \"WW-142\",\n      \"description\": \"FLOOR CLNR CITRUS 975ML\",\n      \"hsn\": \"3402\",\n      \"quantity\": \"48\",\n      \"unit\": \"BTL\",\n      \"unit_price\": \"168.40\",\n      \"discount\": \"4%\",\n      \"taxable_amount\": \"7,759.87\",\n      \"tax_rate\": \"18%\"\n    },\n    {\n      \"item_code\": \"WW-114\",\n      \"description\": \"SONA MASOORI 25KG\",\n      \"hsn\": \"1006\",\n      \"quantity\": \"30\",\n      \"unit\": \"BAG\",\n      \"unit_price\": \"1,325.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"39,750.00\",\n      \"tax_rate\": \"0%\"\n    },\n    {\n      \"item_code\": \"WW-156\",\n      \"description\": \"AGARBATTI MOGRA 120 STK\",\n      \"hsn\": \"3307\",\n      \"quantity\": \"12\",\n      \"unit\": \"BOX\",\n      \"unit_price\": \"46.10\",\n      \"discount\": \"4%\",\n      \"taxable_amount\": \"531.07\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": \"WW-135\",\n      \"description\": \"TOILET SOAP SANDAL 4X100GM\",\n      \"hsn\": \"3401\",\n      \"quantity\": \"36\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"138.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"4,968.00\",\n      \"tax_rate\": \"5%\"\n    }\n  ]\n}",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 810,
+    "output_tokens": 968,
+    "duration_ms": 2665,
+    "recorded": false
+  }
+}

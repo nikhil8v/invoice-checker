@@ -1,0 +1,17 @@
+{
+  "fingerprint": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "f8796c8f1fa050357f70b6f41368265e5a7a96a37d9ea7cc2fa644b5d89f767c",
+    "schema": "82fa16790464766e6f798264c588ee1f6b7d8b034f4d003a0a3e5a7595d0ff56",
+    "file": "73482fbfa74aed81ba6bc87f8903fd565d1fddc45d5e0322a4d29031671ba078"
+  },
+  "recorded_on": "2026-12-31",
+  "response": {
+    "raw_output": "{\n  \"supplier_name\": \"Neerfall Beverages\",\n  \"supplier_gstin\": \"29NRXZN6402C1ZL\",\n  \"buyer_gstin\": \"29QRTZK4821M1Z1\",\n  \"invoice_number\": \"NB-0265\",\n  \"invoice_date\": \"30.04.2026\",\n  \"order_number\": \"PO-2026-0205\",\n  \"taxable_total\": \"11,148.00\",\n  \"cgst_total\": \"437.70\",\n  \"sgst_total\": \"437.70\",\n  \"igst_total\": null,\n  \"other_charges\": \"180.00\",\n  \"other_charges_tax_rate\": \"18%\",\n  \"round_off\": \"-0.40\",\n  \"grand_total\": \"12,203.00\",\n  \"lines\": [\n    {\n      \"item_code\": \"DD-107\",\n      \"description\": \"Mango Fruit Drink 1L\",\n      \"hsn\": \"2202\",\n      \"quantity\": \"30\",\n      \"unit\": \"BTL\",\n      \"unit_price\": \"62.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"1,860.00\",\n      \"tax_rate\": \"5.00\"\n    },\n    {\n      \"item_code\": \"DD-142\",\n      \"description\": \"Cold Coffee 180ml\",\n      \"hsn\": \"2202\",\n      \"quantity\": \"96\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"32.50\",\n      \"discount\": null,\n      \"taxable_amount\": \"3,120.00\",\n      \"tax_rate\": \"5.00\"\n    },\n    {\n      \"item_code\": \"DD-135\",\n      \"description\": \"Tender Coconut Water 200ml\",\n      \"hsn\": \"2009\",\n      \"quantity\": \"96\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"41.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"3,936.00\",\n      \"tax_rate\": \"5.00\"\n    },\n    {\n      \"item_code\": \"DD-128\",\n      \"description\": \"Orange Squash 700ml\",\n      \"hsn\": \"2106\",\n      \"quantity\": \"12\",\n      \"unit\": \"BTL\",\n      \"unit_price\": \"118.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"1,416.00\",\n      \"tax_rate\": \"5.00\"\n    },\n    {\n      \"item_code\": \"DD-114\",\n      \"description\": \"Lemon Soda 750ml\",\n      \"hsn\": \"2202\",\n      \"quantity\": \"24\",\n      \"unit\": \"BTL\",\n      \"unit_price\": \"34.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"816.00\",\n      \"tax_rate\": \"40.00\"\n    }\n  ]\n}",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 810,
+    "output_tokens": 825,
+    "duration_ms": 2481,
+    "recorded": false
+  }
+}

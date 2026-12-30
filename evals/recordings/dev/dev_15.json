@@ -1,0 +1,17 @@
+{
+  "fingerprint": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "f8796c8f1fa050357f70b6f41368265e5a7a96a37d9ea7cc2fa644b5d89f767c",
+    "schema": "82fa16790464766e6f798264c588ee1f6b7d8b034f4d003a0a3e5a7595d0ff56",
+    "file": "dd72e779388a1d3ab873d5a3ee8b0588fdf5cf5066f54b883a6fa2ea7f0e2143"
+  },
+  "recorded_on": "2026-12-31",
+  "response": {
+    "raw_output": "{\n  \"supplier_name\": \"Olivane Bakehouse\",\n  \"supplier_gstin\": \"29QLVZO2290T1ZQ\",\n  \"buyer_gstin\": \"29QRTZK4821M1Z1\",\n  \"invoice_number\": \"OB0395\",\n  \"invoice_date\": \"20 May 2026\",\n  \"order_number\": \"PO-2026-0215\",\n  \"taxable_total\": \"14,508.00\",\n  \"cgst_total\": \"362.70\",\n  \"sgst_total\": \"362.70\",\n  \"igst_total\": null,\n  \"other_charges\": null,\n  \"other_charges_tax_rate\": null,\n  \"round_off\": \"-0.40\",\n  \"grand_total\": \"15,233.00\",\n  \"lines\": [\n    {\n      \"item_code\": null,\n      \"description\": \"South mixture, 400 g\",\n      \"hsn\": \"2106\",\n      \"quantity\": \"48\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"88.50\",\n      \"discount\": null,\n      \"taxable_amount\": \"4,248.00\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": null,\n      \"description\": \"Fruit cake slice pack, 250 g\",\n      \"hsn\": \"1905\",\n      \"quantity\": \"90\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"78.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"7,020.00\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": null,\n      \"description\": \"Salted cracker, 200 g\",\n      \"hsn\": \"1905\",\n      \"quantity\": \"96\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"33.75\",\n      \"discount\": null,\n      \"taxable_amount\": \"3,240.00\",\n      \"tax_rate\": \"5%\"\n    }\n  ]\n}",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 810,
+    "output_tokens": 565,
+    "duration_ms": 1679,
+    "recorded": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "fingerprint": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "f8796c8f1fa050357f70b6f41368265e5a7a96a37d9ea7cc2fa644b5d89f767c",
+    "schema": "82fa16790464766e6f798264c588ee1f6b7d8b034f4d003a0a3e5a7595d0ff56",
+    "file": "270694b85afd144a4d1ff4d5da9179ddf35239cfa3218649721e7a9bd08b651e"
+  },
+  "recorded_on": "2026-12-31",
+  "response": {
+    "raw_output": "{\n  \"supplier_name\": \"Zentari Foods Distributors\",\n  \"supplier_gstin\": \"29XQVZF3105K1Z7\",\n  \"buyer_gstin\": \"29QRTZK4821M1Z1\",\n  \"invoice_number\": \"ZFD/26-27/0434\",\n  \"invoice_date\": \"26/05/2026\",\n  \"order_number\": \"PO-2026-0218\",\n  \"taxable_total\": \"21,738.00\",\n  \"cgst_total\": \"634.17\",\n  \"sgst_total\": \"634.17\",\n  \"igst_total\": null,\n  \"other_charges\": null,\n  \"other_charges_tax_rate\": null,\n  \"round_off\": \"-0.34\",\n  \"grand_total\": \"23,006.00\",\n  \"lines\": [\n    {\n      \"item_code\": \"GG-142\",\n      \"description\": \"Moong Dal 500 g pouch\",\n      \"hsn\": \"0713\",\n      \"quantity\": \"42\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"71.50\",\n      \"discount\": null,\n      \"taxable_amount\": \"3,003.00\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": \"GG-135\",\n      \"description\": \"Washing Powder 1 kg\",\n      \"hsn\": \"3402\",\n      \"quantity\": \"24\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"92.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"2,208.00\",\n      \"tax_rate\": \"18%\"\n    },\n    {\n      \"item_code\": \"GG-149\",\n      \"description\": \"Table Salt 1 kg\",\n      \"hsn\": \"2501\",\n      \"quantity\": \"96\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"22.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"2,112.00\",\n      \"tax_rate\": \"0%\"\n    },\n    {\n      \"item_code\": \"GG-114\",\n      \"description\": \"Sunflower Oil 1 L\",\n      \"hsn\": \"1512\",\n      \"quantity\": \"54\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"156.50\",\n      \"discount\": null,\n      \"taxable_amount\": \"8,451.00\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": \"GG-107\",\n      \"description\": \"Toor Dal 1 kg pouch\",\n      \"hsn\": \"0713\",\n      \"quantity\": \"42\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"142.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"5,964.00\",\n      \"tax_rate\": \"5%\"\n    }\n  ]\n}",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 1370,
+    "output_tokens": 808,
+    "duration_ms": 3709,
+    "recorded": false
+  }
+}

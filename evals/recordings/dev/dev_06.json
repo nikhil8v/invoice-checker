@@ -1,0 +1,17 @@
+{
+  "fingerprint": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "f8796c8f1fa050357f70b6f41368265e5a7a96a37d9ea7cc2fa644b5d89f767c",
+    "schema": "82fa16790464766e6f798264c588ee1f6b7d8b034f4d003a0a3e5a7595d0ff56",
+    "file": "5d2c92e3bd2ce5376ccb02b4a71e1c389850b5e4f821acebe4fa5e198ed12319"
+  },
+  "recorded_on": "2026-12-31",
+  "response": {
+    "raw_output": "{\n  \"supplier_name\": \"Brindavale Wholesale Traders\",\n  \"supplier_gstin\": \"29WXYZB7716R1Z5\",\n  \"buyer_gstin\": \"29QRTZK4821M1Z1\",\n  \"invoice_number\": \"BWT-2627-0278\",\n  \"invoice_date\": \"02-May-2026\",\n  \"order_number\": \"PO-2026-0206\",\n  \"taxable_total\": \"58,613.27\",\n  \"cgst_total\": \"1,633.68\",\n  \"sgst_total\": \"1,633.68\",\n  \"igst_total\": null,\n  \"other_charges\": \"350.00\",\n  \"other_charges_tax_rate\": \"18%\",\n  \"round_off\": \"0.37\",\n  \"grand_total\": \"62,331.00\",\n  \"lines\": [\n    {\n      \"item_code\": \"WW-149\",\n      \"description\": \"FLOOR CLNR PINE 975ML\",\n      \"hsn\": \"3402\",\n      \"quantity\": \"42\",\n      \"unit\": \"BTL\",\n      \"unit_price\": \"168.40\",\n      \"discount\": \"4%\",\n      \"taxable_amount\": \"6,789.89\",\n      \"tax_rate\": \"18%\"\n    },\n    {\n      \"item_code\": \"WW-163\",\n      \"description\": \"LED BULB 9W B22\",\n      \"hsn\": \"8539\",\n      \"quantity\": \"18\",\n      \"unit\": \"PCS\",\n      \"unit_price\": \"71.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"1,278.00\",\n      \"tax_rate\": \"18%\"\n    },\n    {\n      \"item_code\": \"WW-107\",\n      \"description\": \"BASMATI RICE PREM 5KG\",\n      \"hsn\": \"1006\",\n      \"quantity\": \"36\",\n      \"unit\": \"BAG\",\n      \"unit_price\": \"548.00\",\n      \"discount\": \"4%\",\n      \"taxable_amount\": \"18,938.88\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": \"WW-135\",\n      \"description\": \"TOILET SOAP SANDAL 4X100GM\",\n      \"hsn\": \"3401\",\n      \"quantity\": \"42\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"138.00\",\n      \"discount\": null,\n      \"taxable_amount\": \"5,796.00\",\n      \"tax_rate\": \"5%\"\n    },\n    {\n      \"item_code\": \"WW-114\",\n      \"description\": \"SONA MASOORI 25KG\",\n      \"hsn\": \"1006\",\n      \"quantity\": \"12\",\n      \"unit\": \"BAG\",\n      \"unit_price\": \"1,325.00\",\n      \"discount\": \"2.5%\",\n      \"taxable_amount\": \"15,502.50\",\n      \"tax_rate\": \"0%\"\n    },\n    {\n      \"item_code\": \"WW-121\",\n      \"description\": \"TEA DUST STRONG 500GM\",\n      \"hsn\": \"0902\",\n      \"quantity\": \"48\",\n      \"unit\": \"PKT\",\n      \"unit_price\": \"214.75\",\n      \"discount\": null,\n      \"taxable_amount\": \"10,308.00\",\n      \"tax_rate\": \"5%\"\n    }\n  ]\n}",
+    "model": "gemini-3.5-flash-lite",
+    "input_tokens": 810,
+    "output_tokens": 969,
+    "duration_ms": 3137,
+    "recorded": false
+  }
+}

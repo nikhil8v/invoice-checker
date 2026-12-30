@@ -61,7 +61,8 @@ CREATE TABLE IF NOT EXISTS invoices (
     cgst_total     NUMERIC,
     sgst_total     NUMERIC,
     igst_total     NUMERIC,
-    other_charges  NUMERIC,
+    other_charges  NUMERIC,                -- freight, packing and similar, before tax
+    other_charges_tax_rate NUMERIC,        -- percent
     round_off      NUMERIC,
     grand_total    NUMERIC,
     -- Worked out by code from the values above.

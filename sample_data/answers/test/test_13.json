@@ -1,0 +1,80 @@
+{
+  "file": "test_13.pdf",
+  "kind": "digital_pdf",
+  "layout": "wide",
+  "oddity": null,
+  "mistake": {
+    "check": "order_found",
+    "what": "unknown order",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "order_found"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Velmora Personal Care Agency",
+    "supplier_gstin": "27VPQZV1174F1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "VPC26270569",
+    "invoice_date": "05-06-26",
+    "order_number": "PO-2026-9990",
+    "taxable_total": "21,514.35",
+    "cgst_total": null,
+    "sgst_total": null,
+    "igst_total": "1,075.72",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.07",
+    "grand_total": "22,590.00",
+    "lines": [
+      {
+        "item_code": "CC-114",
+        "description": "TOOTHPASTE MINT 150 G",
+        "hsn": "3306",
+        "quantity": "30",
+        "unit": "PCS",
+        "unit_price": "84.00",
+        "discount": "4%",
+        "taxable_amount": "2,419.20",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-121",
+        "description": "TOOTHBRUSH SOFT ADULT",
+        "hsn": "9603",
+        "quantity": "78",
+        "unit": "PCS",
+        "unit_price": "21.50",
+        "discount": null,
+        "taxable_amount": "1,677.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-142",
+        "description": "TALCUM POWDER ROSE 300 G",
+        "hsn": "3304",
+        "quantity": "90",
+        "unit": "PCS",
+        "unit_price": "129.00",
+        "discount": "2.5%",
+        "taxable_amount": "11,319.75",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-107",
+        "description": "COCONUT HAIR OIL 200 ML",
+        "hsn": "3305",
+        "quantity": "66",
+        "unit": "BTL",
+        "unit_price": "92.40",
+        "discount": null,
+        "taxable_amount": "6,098.40",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

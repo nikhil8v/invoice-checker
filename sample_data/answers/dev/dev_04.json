@@ -1,0 +1,63 @@
+{
+  "file": "dev_04.pdf",
+  "kind": "digital_pdf",
+  "layout": "classic",
+  "oddity": null,
+  "mistake": null,
+  "expected": {
+    "state": "cleared",
+    "failed_checks": [],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Zentari Foods Distributors",
+    "supplier_gstin": "29XQVZF3105K1ZC",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "ZFD/26-27/0252",
+    "invoice_date": "28/04/2026",
+    "order_number": "PO-2026-0204",
+    "taxable_total": "21,948.00",
+    "cgst_total": "656.34",
+    "sgst_total": "656.34",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.32",
+    "grand_total": "23,261.00",
+    "lines": [
+      {
+        "item_code": "GG-114",
+        "description": "Sunflower Oil 1 L",
+        "hsn": "1512",
+        "quantity": "48",
+        "unit": "PCS",
+        "unit_price": "156.50",
+        "discount": null,
+        "taxable_amount": "7,512.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-135",
+        "description": "Washing Powder 1 kg",
+        "hsn": "3402",
+        "quantity": "18",
+        "unit": "PCS",
+        "unit_price": "92.00",
+        "discount": null,
+        "taxable_amount": "1,656.00",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "GG-107",
+        "description": "Toor Dal 1 kg pouch",
+        "hsn": "0713",
+        "quantity": "90",
+        "unit": "PCS",
+        "unit_price": "142.00",
+        "discount": null,
+        "taxable_amount": "12,780.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

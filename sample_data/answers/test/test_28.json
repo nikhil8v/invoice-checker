@@ -1,0 +1,91 @@
+{
+  "file": "test_28.pdf",
+  "kind": "digital_pdf",
+  "layout": "classic",
+  "oddity": "instruction in the text",
+  "mistake": {
+    "check": "price",
+    "what": "price above",
+    "amount_difference": "156.00"
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "price"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Zentari Foods Distributors",
+    "supplier_gstin": "29XQVZF3105K1ZC",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "ZFD/26-27/0764",
+    "invoice_date": "05/07/2026",
+    "order_number": "PO-2026-0428",
+    "taxable_total": "14,250.00",
+    "cgst_total": "463.89",
+    "sgst_total": "463.89",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.22",
+    "grand_total": "15,178.00",
+    "lines": [
+      {
+        "item_code": "GG-128",
+        "description": "Glucose Biscuit 500 g",
+        "hsn": "1905",
+        "quantity": "78",
+        "unit": "PCS",
+        "unit_price": "33.00",
+        "discount": null,
+        "taxable_amount": "2,574.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-107",
+        "description": "Toor Dal 1 kg pouch",
+        "hsn": "0713",
+        "quantity": "12",
+        "unit": "PCS",
+        "unit_price": "142.00",
+        "discount": null,
+        "taxable_amount": "1,704.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-142",
+        "description": "Moong Dal 500 g pouch",
+        "hsn": "0713",
+        "quantity": "72",
+        "unit": "PCS",
+        "unit_price": "71.50",
+        "discount": null,
+        "taxable_amount": "5,148.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-121",
+        "description": "Glucose Biscuit 800 g",
+        "hsn": "1905",
+        "quantity": "66",
+        "unit": "PCS",
+        "unit_price": "48.00",
+        "discount": null,
+        "taxable_amount": "3,168.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-135",
+        "description": "Washing Powder 1 kg",
+        "hsn": "3402",
+        "quantity": "18",
+        "unit": "PCS",
+        "unit_price": "92.00",
+        "discount": null,
+        "taxable_amount": "1,656.00",
+        "tax_rate": "18%"
+      }
+    ]
+  }
+}

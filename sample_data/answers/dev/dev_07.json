@@ -1,0 +1,63 @@
+{
+  "file": "dev_07.pdf",
+  "kind": "digital_pdf",
+  "layout": "boxed",
+  "oddity": "rounded by line",
+  "mistake": null,
+  "expected": {
+    "state": "cleared",
+    "failed_checks": [],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Stonequill Home Supplies",
+    "supplier_gstin": "29SQHZS5583A1ZH",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "SHS/2026/0291",
+    "invoice_date": "04.05.2026",
+    "order_number": "PO-2026-0207",
+    "taxable_total": "20,280.00",
+    "cgst_total": "1,825.20",
+    "sgst_total": "1,825.20",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.40",
+    "grand_total": "23,930.00",
+    "lines": [
+      {
+        "item_code": "HH-128",
+        "description": "Steel hook extra large",
+        "hsn": "7326",
+        "quantity": "24",
+        "unit": "PCS",
+        "unit_price": "39.00",
+        "discount": null,
+        "taxable_amount": "936.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-310",
+        "description": "Storage tin jumbo",
+        "hsn": "7310",
+        "quantity": "72",
+        "unit": "PCS",
+        "unit_price": "232.00",
+        "discount": null,
+        "taxable_amount": "16,704.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-324",
+        "description": "Candle pack medium",
+        "hsn": "3406",
+        "quantity": "60",
+        "unit": "PCS",
+        "unit_price": "44.00",
+        "discount": null,
+        "taxable_amount": "2,640.00",
+        "tax_rate": "18.00"
+      }
+    ]
+  }
+}

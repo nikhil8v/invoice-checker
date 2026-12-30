@@ -1,0 +1,87 @@
+{
+  "file": "test_50.jpg",
+  "kind": "image",
+  "layout": "wide",
+  "oddity": null,
+  "mistake": null,
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Velmora Personal Care Agency",
+    "supplier_gstin": "27VPQZV1174F1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "VPC26271050",
+    "invoice_date": "18-08-26",
+    "order_number": "PO-2026-0450",
+    "taxable_total": "24,056.46",
+    "cgst_total": null,
+    "sgst_total": null,
+    "igst_total": "1,362.53",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.01",
+    "grand_total": "25,419.00",
+    "lines": [
+      {
+        "item_code": "CC-142",
+        "description": "TALCUM POWDER ROSE 300 G",
+        "hsn": "3304",
+        "quantity": "78",
+        "unit": "PCS",
+        "unit_price": "129.00",
+        "discount": "4%",
+        "taxable_amount": "9,659.52",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-114",
+        "description": "TOOTHPASTE MINT 150 G",
+        "hsn": "3306",
+        "quantity": "96",
+        "unit": "PCS",
+        "unit_price": "84.00",
+        "discount": null,
+        "taxable_amount": "8,064.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-107",
+        "description": "COCONUT HAIR OIL 200 ML",
+        "hsn": "3305",
+        "quantity": "36",
+        "unit": "BTL",
+        "unit_price": "92.40",
+        "discount": "7.5%",
+        "taxable_amount": "3,076.92",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-135",
+        "description": "HAND WASH NEEM 250 ML",
+        "hsn": "3401",
+        "quantity": "18",
+        "unit": "BTL",
+        "unit_price": "68.25",
+        "discount": null,
+        "taxable_amount": "1,228.50",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "CC-128",
+        "description": "SHAMPOO HERBAL 340 ML",
+        "hsn": "3305",
+        "quantity": "12",
+        "unit": "BTL",
+        "unit_price": "176.00",
+        "discount": "4%",
+        "taxable_amount": "2,027.52",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

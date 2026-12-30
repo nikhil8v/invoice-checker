@@ -1,0 +1,95 @@
+{
+  "file": "dev_18.jpg",
+  "kind": "image",
+  "layout": "classic",
+  "oddity": null,
+  "mistake": {
+    "check": "required_fields",
+    "what": "bad GSTIN",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "required_fields",
+      "supplier"
+    ],
+    "notes": [
+      "A GSTIN with a wrong digit also differs from the order's supplier.",
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Zentari Foods Distributors",
+    "supplier_gstin": "29XQVZF3105K1Z7",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "ZFD/26-27/0434",
+    "invoice_date": "26/05/2026",
+    "order_number": "PO-2026-0218",
+    "taxable_total": "21,738.00",
+    "cgst_total": "634.17",
+    "sgst_total": "634.17",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.34",
+    "grand_total": "23,006.00",
+    "lines": [
+      {
+        "item_code": "GG-142",
+        "description": "Moong Dal 500 g pouch",
+        "hsn": "0713",
+        "quantity": "42",
+        "unit": "PCS",
+        "unit_price": "71.50",
+        "discount": null,
+        "taxable_amount": "3,003.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-135",
+        "description": "Washing Powder 1 kg",
+        "hsn": "3402",
+        "quantity": "24",
+        "unit": "PCS",
+        "unit_price": "92.00",
+        "discount": null,
+        "taxable_amount": "2,208.00",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "GG-149",
+        "description": "Table Salt 1 kg",
+        "hsn": "2501",
+        "quantity": "96",
+        "unit": "PCS",
+        "unit_price": "22.00",
+        "discount": null,
+        "taxable_amount": "2,112.00",
+        "tax_rate": "0%"
+      },
+      {
+        "item_code": "GG-114",
+        "description": "Sunflower Oil 1 L",
+        "hsn": "1512",
+        "quantity": "54",
+        "unit": "PCS",
+        "unit_price": "156.50",
+        "discount": null,
+        "taxable_amount": "8,451.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-107",
+        "description": "Toor Dal 1 kg pouch",
+        "hsn": "0713",
+        "quantity": "42",
+        "unit": "PCS",
+        "unit_price": "142.00",
+        "discount": null,
+        "taxable_amount": "5,964.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

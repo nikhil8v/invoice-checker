@@ -1,0 +1,104 @@
+{
+  "file": "dev_09.jpg",
+  "kind": "image",
+  "layout": "boxed",
+  "oddity": null,
+  "mistake": {
+    "check": "line_sum",
+    "what": "wrong line sum",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "line_sum"
+    ],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Stonequill Home Supplies",
+    "supplier_gstin": "29SQHZS5583A1ZH",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "SHS/2026/0317",
+    "invoice_date": "08.05.2026",
+    "order_number": "PO-2026-0209",
+    "taxable_total": "15,192.00",
+    "cgst_total": "1,367.28",
+    "sgst_total": "1,367.28",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.44",
+    "grand_total": "17,927.00",
+    "lines": [
+      {
+        "item_code": "HH-373",
+        "description": "Paper roll extra large",
+        "hsn": "4818",
+        "quantity": "30",
+        "unit": "PCS",
+        "unit_price": "88.00",
+        "discount": null,
+        "taxable_amount": "2,730.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-394",
+        "description": "Bin liner medium",
+        "hsn": "3923",
+        "quantity": "54",
+        "unit": "PCS",
+        "unit_price": "63.00",
+        "discount": null,
+        "taxable_amount": "3,402.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-359",
+        "description": "Paper roll medium",
+        "hsn": "4818",
+        "quantity": "36",
+        "unit": "PCS",
+        "unit_price": "56.00",
+        "discount": null,
+        "taxable_amount": "2,016.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-149",
+        "description": "Plastic mug medium",
+        "hsn": "3924",
+        "quantity": "12",
+        "unit": "PCS",
+        "unit_price": "33.00",
+        "discount": null,
+        "taxable_amount": "396.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-121",
+        "description": "Steel hook large",
+        "hsn": "7326",
+        "quantity": "84",
+        "unit": "PCS",
+        "unit_price": "32.00",
+        "discount": null,
+        "taxable_amount": "2,688.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-170",
+        "description": "Plastic mug jumbo",
+        "hsn": "3924",
+        "quantity": "66",
+        "unit": "PCS",
+        "unit_price": "60.00",
+        "discount": null,
+        "taxable_amount": "3,960.00",
+        "tax_rate": "18.00"
+      }
+    ]
+  }
+}

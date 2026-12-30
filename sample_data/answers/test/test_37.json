@@ -1,0 +1,80 @@
+{
+  "file": "test_37.pdf",
+  "kind": "digital_pdf",
+  "layout": "till",
+  "oddity": null,
+  "mistake": {
+    "check": "quantity",
+    "what": "quantity over order",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "quantity"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Dhavala Dairy Depot",
+    "supplier_gstin": "29DWDZD8831P1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "DD/0881",
+    "invoice_date": "23 Jul 2026",
+    "order_number": "PO-2026-0437",
+    "taxable_total": "81,840.00",
+    "cgst_total": "2,046.00",
+    "sgst_total": "2,046.00",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": null,
+    "grand_total": "85,932.00",
+    "lines": [
+      {
+        "item_code": "YY-114",
+        "description": "BUTTER SALTED 500G",
+        "hsn": "0405",
+        "quantity": "66",
+        "unit": "PCS",
+        "unit_price": "262.00",
+        "discount": null,
+        "taxable_amount": "17,292.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-135",
+        "description": "CONDENSED MILK 380G",
+        "hsn": "0402",
+        "quantity": "30",
+        "unit": "PCS",
+        "unit_price": "128.00",
+        "discount": null,
+        "taxable_amount": "3,840.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-107",
+        "description": "GHEE COW 1L TIN",
+        "hsn": "0405",
+        "quantity": "66",
+        "unit": "PCS",
+        "unit_price": "598.00",
+        "discount": null,
+        "taxable_amount": "39,468.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-128",
+        "description": "MILK POWDER 500G",
+        "hsn": "0402",
+        "quantity": "90",
+        "unit": "PKT",
+        "unit_price": "236.00",
+        "discount": null,
+        "taxable_amount": "21,240.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

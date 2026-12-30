@@ -1,0 +1,82 @@
+{
+  "file": "test_10.jpg",
+  "kind": "image",
+  "layout": "till",
+  "oddity": null,
+  "mistake": {
+    "check": "price",
+    "what": "price above",
+    "amount_difference": "540.00"
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "price"
+    ],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Dhavala Dairy Depot",
+    "supplier_gstin": "29DWDZD8831P1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "DD/0530",
+    "invoice_date": "30 May 2026",
+    "order_number": "PO-2026-0410",
+    "taxable_total": "80,748.00",
+    "cgst_total": "2,018.70",
+    "sgst_total": "2,018.70",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.40",
+    "grand_total": "84,785.00",
+    "lines": [
+      {
+        "item_code": "YY-135",
+        "description": "CONDENSED MILK 380G",
+        "hsn": "0402",
+        "quantity": "54",
+        "unit": "PCS",
+        "unit_price": "138.00",
+        "discount": null,
+        "taxable_amount": "7,452.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-107",
+        "description": "GHEE COW 1L TIN",
+        "hsn": "0405",
+        "quantity": "96",
+        "unit": "PCS",
+        "unit_price": "598.00",
+        "discount": null,
+        "taxable_amount": "57,408.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-114",
+        "description": "BUTTER SALTED 500G",
+        "hsn": "0405",
+        "quantity": "12",
+        "unit": "PCS",
+        "unit_price": "262.00",
+        "discount": null,
+        "taxable_amount": "3,144.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-128",
+        "description": "MILK POWDER 500G",
+        "hsn": "0402",
+        "quantity": "54",
+        "unit": "PKT",
+        "unit_price": "236.00",
+        "discount": null,
+        "taxable_amount": "12,744.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

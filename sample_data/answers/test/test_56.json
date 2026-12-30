@@ -1,0 +1,69 @@
+{
+  "file": "test_56.pdf",
+  "kind": "digital_pdf",
+  "layout": "till",
+  "oddity": null,
+  "mistake": {
+    "check": "tax",
+    "what": "tax rate differs from order",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "tax"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Dhavala Dairy Depot",
+    "supplier_gstin": "29DWDZD8831P1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "DD/1128",
+    "invoice_date": "30 Aug 2026",
+    "order_number": "PO-2026-0456",
+    "taxable_total": "24,318.00",
+    "cgst_total": "707.79",
+    "sgst_total": "707.79",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.42",
+    "grand_total": "25,734.00",
+    "lines": [
+      {
+        "item_code": "YY-135",
+        "description": "CONDENSED MILK 380G",
+        "hsn": "0402",
+        "quantity": "12",
+        "unit": "PCS",
+        "unit_price": "128.00",
+        "discount": null,
+        "taxable_amount": "1,536.00",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "YY-107",
+        "description": "GHEE COW 1L TIN",
+        "hsn": "0405",
+        "quantity": "30",
+        "unit": "PCS",
+        "unit_price": "598.00",
+        "discount": null,
+        "taxable_amount": "17,940.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-121",
+        "description": "CHEESE SLICES 200G",
+        "hsn": "0406",
+        "quantity": "36",
+        "unit": "PKT",
+        "unit_price": "134.50",
+        "discount": null,
+        "taxable_amount": "4,842.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "file": "test_12.pdf",
+  "kind": "digital_pdf",
+  "layout": "boxed",
+  "oddity": null,
+  "mistake": {
+    "check": "unit",
+    "what": "unit without conversion",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "unit"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Neerfall Beverages",
+    "supplier_gstin": "29NRXZN6402C1ZL",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "NB-0556",
+    "invoice_date": "03.06.2026",
+    "order_number": "PO-2026-0412",
+    "taxable_total": "13,032.00",
+    "cgst_total": "342.00",
+    "sgst_total": "342.00",
+    "igst_total": null,
+    "other_charges": "180.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": null,
+    "grand_total": "13,896.00",
+    "lines": [
+      {
+        "item_code": "DD-142",
+        "description": "Cold Coffee 180ml",
+        "hsn": "2202",
+        "quantity": "312",
+        "unit": "PCS",
+        "unit_price": "32.50",
+        "discount": null,
+        "taxable_amount": "10,140.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-135",
+        "description": "Tender Coconut Water 200ml",
+        "hsn": "2009",
+        "quantity": "36",
+        "unit": "PCS",
+        "unit_price": "41.00",
+        "discount": null,
+        "taxable_amount": "1,476.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-128",
+        "description": "Orange Squash 700ml",
+        "hsn": "2106",
+        "quantity": "12",
+        "unit": "BTL",
+        "unit_price": "118.00",
+        "discount": null,
+        "taxable_amount": "1,416.00",
+        "tax_rate": "5.00"
+      }
+    ]
+  }
+}

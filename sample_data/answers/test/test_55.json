@@ -1,0 +1,91 @@
+{
+  "file": "test_55.pdf",
+  "kind": "digital_pdf",
+  "layout": "plain",
+  "oddity": null,
+  "mistake": {
+    "check": "total",
+    "what": "wrong total",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "total"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Olivane Bakehouse",
+    "supplier_gstin": "29QLVZO2290T1ZQ",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "OB1115",
+    "invoice_date": "28 August 2026",
+    "order_number": "PO-2026-0455",
+    "taxable_total": "21,232.50",
+    "cgst_total": "530.81",
+    "sgst_total": "530.81",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.12",
+    "grand_total": "22,394.00",
+    "lines": [
+      {
+        "item_code": null,
+        "description": "South mixture, 400 g",
+        "hsn": "2106",
+        "quantity": "96",
+        "unit": "PKT",
+        "unit_price": "88.50",
+        "discount": null,
+        "taxable_amount": "8,496.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Orange cream wafer, 75 g",
+        "hsn": "1905",
+        "quantity": "84",
+        "unit": "PKT",
+        "unit_price": "26.00",
+        "discount": null,
+        "taxable_amount": "2,184.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Salted cracker, 200 g",
+        "hsn": "1905",
+        "quantity": "30",
+        "unit": "PKT",
+        "unit_price": "33.75",
+        "discount": null,
+        "taxable_amount": "1,012.50",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Fruit cake slice pack, 250 g",
+        "hsn": "1905",
+        "quantity": "78",
+        "unit": "PKT",
+        "unit_price": "78.00",
+        "discount": null,
+        "taxable_amount": "6,084.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Potato chips classic, 90 g",
+        "hsn": "2005",
+        "quantity": "96",
+        "unit": "PKT",
+        "unit_price": "36.00",
+        "discount": null,
+        "taxable_amount": "3,456.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

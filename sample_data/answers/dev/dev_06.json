@@ -1,0 +1,102 @@
+{
+  "file": "dev_06.pdf",
+  "kind": "digital_pdf",
+  "layout": "busy",
+  "oddity": null,
+  "mistake": {
+    "check": "total",
+    "what": "wrong total",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "total"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Brindavale Wholesale Traders",
+    "supplier_gstin": "29WXYZB7716R1Z5",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "BWT-2627-0278",
+    "invoice_date": "02-May-2026",
+    "order_number": "PO-2026-0206",
+    "taxable_total": "58,613.27",
+    "cgst_total": "1,633.68",
+    "sgst_total": "1,633.68",
+    "igst_total": null,
+    "other_charges": "350.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": "0.37",
+    "grand_total": "62,331.00",
+    "lines": [
+      {
+        "item_code": "WW-149",
+        "description": "FLOOR CLNR PINE 975ML",
+        "hsn": "3402",
+        "quantity": "42",
+        "unit": "BTL",
+        "unit_price": "168.40",
+        "discount": "4%",
+        "taxable_amount": "6,789.89",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "WW-163",
+        "description": "LED BULB 9W B22",
+        "hsn": "8539",
+        "quantity": "18",
+        "unit": "PCS",
+        "unit_price": "71.00",
+        "discount": null,
+        "taxable_amount": "1,278.00",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "WW-107",
+        "description": "BASMATI RICE PREM 5KG",
+        "hsn": "1006",
+        "quantity": "36",
+        "unit": "BAG",
+        "unit_price": "548.00",
+        "discount": "4%",
+        "taxable_amount": "18,938.88",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "WW-135",
+        "description": "TOILET SOAP SANDAL 4X100GM",
+        "hsn": "3401",
+        "quantity": "42",
+        "unit": "PKT",
+        "unit_price": "138.00",
+        "discount": null,
+        "taxable_amount": "5,796.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "WW-114",
+        "description": "SONA MASOORI 25KG",
+        "hsn": "1006",
+        "quantity": "12",
+        "unit": "BAG",
+        "unit_price": "1,325.00",
+        "discount": "2.5%",
+        "taxable_amount": "15,502.50",
+        "tax_rate": "0%"
+      },
+      {
+        "item_code": "WW-121",
+        "description": "TEA DUST STRONG 500GM",
+        "hsn": "0902",
+        "quantity": "48",
+        "unit": "PKT",
+        "unit_price": "214.75",
+        "discount": null,
+        "taxable_amount": "10,308.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

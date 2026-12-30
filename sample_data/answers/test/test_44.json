@@ -1,0 +1,69 @@
+{
+  "file": "test_44.pdf",
+  "kind": "digital_pdf",
+  "layout": "classic",
+  "oddity": null,
+  "mistake": {
+    "check": "supplier",
+    "what": "different supplier",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "supplier"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Pallavar Spice Mills",
+    "supplier_gstin": "33TRWZM6628N1ZT",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "PSM/0972",
+    "invoice_date": "06/08/2026",
+    "order_number": "PO-2026-0444",
+    "taxable_total": "13,351.50",
+    "cgst_total": null,
+    "sgst_total": null,
+    "igst_total": "667.58",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.08",
+    "grand_total": "14,019.00",
+    "lines": [
+      {
+        "item_code": "SS-149",
+        "description": "Garam Masala 100 g",
+        "hsn": "0910",
+        "quantity": "60",
+        "unit": "PKT",
+        "unit_price": "74.00",
+        "discount": null,
+        "taxable_amount": "4,440.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-142",
+        "description": "Mustard Seed 500 g",
+        "hsn": "1207",
+        "quantity": "78",
+        "unit": "PKT",
+        "unit_price": "64.75",
+        "discount": null,
+        "taxable_amount": "5,050.50",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-114",
+        "description": "Turmeric Powder 200 g",
+        "hsn": "0910",
+        "quantity": "66",
+        "unit": "PKT",
+        "unit_price": "58.50",
+        "discount": null,
+        "taxable_amount": "3,861.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

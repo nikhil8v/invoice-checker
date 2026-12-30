@@ -1,0 +1,82 @@
+{
+  "file": "test_03.jpg",
+  "kind": "image",
+  "layout": "boxed",
+  "oddity": null,
+  "mistake": {
+    "check": "order_found",
+    "what": "closed order",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "order_found"
+    ],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Neerfall Beverages",
+    "supplier_gstin": "29NRXZN6402C1ZL",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "NB-0439",
+    "invoice_date": "16.05.2026",
+    "order_number": "PO-2026-0403",
+    "taxable_total": "11,736.00",
+    "cgst_total": "880.80",
+    "sgst_total": "880.80",
+    "igst_total": null,
+    "other_charges": "180.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": "0.40",
+    "grand_total": "13,678.00",
+    "lines": [
+      {
+        "item_code": "DD-135",
+        "description": "Tender Coconut Water 200ml",
+        "hsn": "2009",
+        "quantity": "36",
+        "unit": "PCS",
+        "unit_price": "41.00",
+        "discount": null,
+        "taxable_amount": "1,476.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-114",
+        "description": "Lemon Soda 750ml",
+        "hsn": "2202",
+        "quantity": "96",
+        "unit": "BTL",
+        "unit_price": "34.00",
+        "discount": null,
+        "taxable_amount": "3,264.00",
+        "tax_rate": "40.00"
+      },
+      {
+        "item_code": "DD-128",
+        "description": "Orange Squash 700ml",
+        "hsn": "2106",
+        "quantity": "12",
+        "unit": "BTL",
+        "unit_price": "118.00",
+        "discount": null,
+        "taxable_amount": "1,416.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-107",
+        "description": "Mango Fruit Drink 1L",
+        "hsn": "2202",
+        "quantity": "90",
+        "unit": "BTL",
+        "unit_price": "62.00",
+        "discount": null,
+        "taxable_amount": "5,580.00",
+        "tax_rate": "5.00"
+      }
+    ]
+  }
+}

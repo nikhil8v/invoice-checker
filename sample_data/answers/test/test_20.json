@@ -1,0 +1,74 @@
+{
+  "file": "test_20.pdf",
+  "kind": "digital_pdf",
+  "layout": "classic",
+  "oddity": "partial delivery",
+  "mistake": null,
+  "expected": {
+    "state": "cleared",
+    "failed_checks": [],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Pallavar Spice Mills",
+    "supplier_gstin": "33VKJZP9043D1Z1",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "PSM/0660",
+    "invoice_date": "19/06/2026",
+    "order_number": "PO-2026-0420",
+    "taxable_total": "7,719.50",
+    "cgst_total": null,
+    "sgst_total": null,
+    "igst_total": "385.98",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.48",
+    "grand_total": "8,105.00",
+    "lines": [
+      {
+        "item_code": "SS-114",
+        "description": "Turmeric Powder 200 g",
+        "hsn": "0910",
+        "quantity": "20",
+        "unit": "PKT",
+        "unit_price": "58.50",
+        "discount": null,
+        "taxable_amount": "1,170.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-128",
+        "description": "Black Pepper 100 g",
+        "hsn": "0904",
+        "quantity": "20",
+        "unit": "PKT",
+        "unit_price": "112.25",
+        "discount": null,
+        "taxable_amount": "2,245.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-142",
+        "description": "Mustard Seed 500 g",
+        "hsn": "1207",
+        "quantity": "22",
+        "unit": "PKT",
+        "unit_price": "64.75",
+        "discount": null,
+        "taxable_amount": "1,424.50",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-135",
+        "description": "Cumin Seed 200 g",
+        "hsn": "0909",
+        "quantity": "30",
+        "unit": "PKT",
+        "unit_price": "96.00",
+        "discount": null,
+        "taxable_amount": "2,880.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "file": "test_57.pdf",
+  "kind": "digital_pdf",
+  "layout": "plain",
+  "oddity": null,
+  "mistake": {
+    "check": "order_found",
+    "what": "no order number",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "order_found"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Olivane Bakehouse",
+    "supplier_gstin": "29QLVZO2290T1ZQ",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "OB1141",
+    "invoice_date": "01 September 2026",
+    "order_number": null,
+    "taxable_total": "10,450.50",
+    "cgst_total": "261.26",
+    "sgst_total": "261.26",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.02",
+    "grand_total": "10,973.00",
+    "lines": [
+      {
+        "item_code": null,
+        "description": "Potato chips classic, 90 g",
+        "hsn": "2005",
+        "quantity": "84",
+        "unit": "PKT",
+        "unit_price": "36.00",
+        "discount": null,
+        "taxable_amount": "3,024.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Suji rusk, 300 g packet",
+        "hsn": "1905",
+        "quantity": "54",
+        "unit": "PKT",
+        "unit_price": "42.50",
+        "discount": null,
+        "taxable_amount": "2,295.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Orange cream wafer, 75 g",
+        "hsn": "1905",
+        "quantity": "48",
+        "unit": "PKT",
+        "unit_price": "26.00",
+        "discount": null,
+        "taxable_amount": "1,248.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Fruit cake slice pack, 250 g",
+        "hsn": "1905",
+        "quantity": "42",
+        "unit": "PKT",
+        "unit_price": "78.00",
+        "discount": null,
+        "taxable_amount": "3,276.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Salted cracker, 200 g",
+        "hsn": "1905",
+        "quantity": "18",
+        "unit": "PKT",
+        "unit_price": "33.75",
+        "discount": null,
+        "taxable_amount": "607.50",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "file": "test_51.jpg",
+  "kind": "image",
+  "layout": "wide",
+  "oddity": null,
+  "mistake": {
+    "check": "total",
+    "what": "wrong total",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "total"
+    ],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Velmora Personal Care Agency",
+    "supplier_gstin": "27VPQZV1174F1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "VPC26271063",
+    "invoice_date": "20-08-26",
+    "order_number": "PO-2026-0451",
+    "taxable_total": "22,737.75",
+    "cgst_total": null,
+    "sgst_total": null,
+    "igst_total": "1,946.06",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.19",
+    "grand_total": "24,784.00",
+    "lines": [
+      {
+        "item_code": "CC-142",
+        "description": "TALCUM POWDER ROSE 300 G",
+        "hsn": "3304",
+        "quantity": "30",
+        "unit": "PCS",
+        "unit_price": "129.00",
+        "discount": "2.5%",
+        "taxable_amount": "3,773.25",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-114",
+        "description": "TOOTHPASTE MINT 150 G",
+        "hsn": "3306",
+        "quantity": "96",
+        "unit": "PCS",
+        "unit_price": "84.00",
+        "discount": null,
+        "taxable_amount": "8,064.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-107",
+        "description": "COCONUT HAIR OIL 200 ML",
+        "hsn": "3305",
+        "quantity": "30",
+        "unit": "BTL",
+        "unit_price": "92.40",
+        "discount": "7.5%",
+        "taxable_amount": "2,564.10",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-128",
+        "description": "SHAMPOO HERBAL 340 ML",
+        "hsn": "3305",
+        "quantity": "12",
+        "unit": "BTL",
+        "unit_price": "176.00",
+        "discount": null,
+        "taxable_amount": "2,112.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-135",
+        "description": "HAND WASH NEEM 250 ML",
+        "hsn": "3401",
+        "quantity": "96",
+        "unit": "BTL",
+        "unit_price": "68.25",
+        "discount": "5%",
+        "taxable_amount": "6,224.40",
+        "tax_rate": "18%"
+      }
+    ]
+  }
+}

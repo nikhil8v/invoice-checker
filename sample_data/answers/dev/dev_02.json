@@ -1,0 +1,91 @@
+{
+  "file": "dev_02.pdf",
+  "kind": "digital_pdf",
+  "layout": "plain",
+  "oddity": null,
+  "mistake": {
+    "check": "tax",
+    "what": "wrong tax",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "tax"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Olivane Bakehouse",
+    "supplier_gstin": "29QLVZO2290T1ZQ",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "OB0226",
+    "invoice_date": "24 April 2026",
+    "order_number": "PO-2026-0202",
+    "taxable_total": "13,035.00",
+    "cgst_total": "370.88",
+    "sgst_total": "370.88",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.24",
+    "grand_total": "13,777.00",
+    "lines": [
+      {
+        "item_code": null,
+        "description": "Suji rusk, 300 g packet",
+        "hsn": "1905",
+        "quantity": "60",
+        "unit": "PKT",
+        "unit_price": "42.50",
+        "discount": null,
+        "taxable_amount": "2,550.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Fruit cake slice pack, 250 g",
+        "hsn": "1905",
+        "quantity": "30",
+        "unit": "PKT",
+        "unit_price": "78.00",
+        "discount": null,
+        "taxable_amount": "2,340.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Salted cracker, 200 g",
+        "hsn": "1905",
+        "quantity": "72",
+        "unit": "PKT",
+        "unit_price": "33.75",
+        "discount": null,
+        "taxable_amount": "2,430.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Orange cream wafer, 75 g",
+        "hsn": "1905",
+        "quantity": "36",
+        "unit": "PKT",
+        "unit_price": "26.00",
+        "discount": null,
+        "taxable_amount": "936.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "South mixture, 400 g",
+        "hsn": "2106",
+        "quantity": "54",
+        "unit": "PKT",
+        "unit_price": "88.50",
+        "discount": null,
+        "taxable_amount": "4,779.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "file": "test_18.jpg",
+  "kind": "image",
+  "layout": "classic",
+  "oddity": null,
+  "mistake": null,
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Pallavar Spice Mills",
+    "supplier_gstin": "33VKJZP9043D1Z1",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "PSM/0634",
+    "invoice_date": "15/06/2026",
+    "order_number": "PO-2026-0418",
+    "taxable_total": "33,546.00",
+    "cgst_total": null,
+    "sgst_total": null,
+    "igst_total": "1,677.30",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.30",
+    "grand_total": "35,223.00",
+    "lines": [
+      {
+        "item_code": "SS-142",
+        "description": "Mustard Seed 500 g",
+        "hsn": "1207",
+        "quantity": "18",
+        "unit": "PKT",
+        "unit_price": "64.75",
+        "discount": null,
+        "taxable_amount": "1,165.50",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-107",
+        "description": "Chilli Powder 500 g",
+        "hsn": "0904",
+        "quantity": "72",
+        "unit": "PKT",
+        "unit_price": "168.00",
+        "discount": null,
+        "taxable_amount": "12,096.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-121",
+        "description": "Coriander Seed 1 kg",
+        "hsn": "0909",
+        "quantity": "72",
+        "unit": "PKT",
+        "unit_price": "187.00",
+        "discount": null,
+        "taxable_amount": "13,464.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-128",
+        "description": "Black Pepper 100 g",
+        "hsn": "0904",
+        "quantity": "42",
+        "unit": "PKT",
+        "unit_price": "112.25",
+        "discount": null,
+        "taxable_amount": "4,714.50",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-114",
+        "description": "Turmeric Powder 200 g",
+        "hsn": "0910",
+        "quantity": "36",
+        "unit": "PKT",
+        "unit_price": "58.50",
+        "discount": null,
+        "taxable_amount": "2,106.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

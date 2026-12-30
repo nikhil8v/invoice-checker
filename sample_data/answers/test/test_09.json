@@ -1,0 +1,67 @@
+{
+  "file": "test_09.pdf",
+  "kind": "digital_pdf",
+  "layout": "till",
+  "oddity": "unconfirmed wording",
+  "mistake": null,
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "item"
+    ],
+    "notes": [
+      "Nobody has confirmed this wording yet."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Dhavala Dairy Depot",
+    "supplier_gstin": "29DWDZD8831P1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "DD/0517",
+    "invoice_date": "28 May 2026",
+    "order_number": "PO-2026-0409",
+    "taxable_total": "34,008.00",
+    "cgst_total": "850.20",
+    "sgst_total": "850.20",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.40",
+    "grand_total": "35,708.00",
+    "lines": [
+      {
+        "item_code": null,
+        "description": "SLICED CHEESE 200",
+        "hsn": "0406",
+        "quantity": "24",
+        "unit": "PKT",
+        "unit_price": "134.50",
+        "discount": null,
+        "taxable_amount": "3,228.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-128",
+        "description": "MILK POWDER 500G",
+        "hsn": "0402",
+        "quantity": "24",
+        "unit": "PKT",
+        "unit_price": "236.00",
+        "discount": null,
+        "taxable_amount": "5,664.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-107",
+        "description": "GHEE COW 1L TIN",
+        "hsn": "0405",
+        "quantity": "42",
+        "unit": "PCS",
+        "unit_price": "598.00",
+        "discount": null,
+        "taxable_amount": "25,116.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

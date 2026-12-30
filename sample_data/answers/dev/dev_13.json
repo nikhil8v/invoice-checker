@@ -1,0 +1,76 @@
+{
+  "file": "dev_13.jpg",
+  "kind": "image",
+  "layout": "busy",
+  "oddity": null,
+  "mistake": null,
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Brindavale Wholesale Traders",
+    "supplier_gstin": "29WXYZB7716R1Z5",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "BWT-2627-0369",
+    "invoice_date": "16-May-2026",
+    "order_number": "PO-2026-0213",
+    "taxable_total": "59,435.85",
+    "cgst_total": "1,688.03",
+    "sgst_total": "1,688.03",
+    "igst_total": null,
+    "other_charges": "350.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": "0.09",
+    "grand_total": "63,162.00",
+    "lines": [
+      {
+        "item_code": "WW-128",
+        "description": "TEA DUST STRONG 250GM",
+        "hsn": "0902",
+        "quantity": "72",
+        "unit": "PKT",
+        "unit_price": "109.25",
+        "discount": "7.5%",
+        "taxable_amount": "7,276.05",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "WW-163",
+        "description": "LED BULB 9W B22",
+        "hsn": "8539",
+        "quantity": "60",
+        "unit": "PCS",
+        "unit_price": "71.00",
+        "discount": null,
+        "taxable_amount": "4,260.00",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "WW-114",
+        "description": "SONA MASOORI 25KG",
+        "hsn": "1006",
+        "quantity": "30",
+        "unit": "BAG",
+        "unit_price": "1,325.00",
+        "discount": "10%",
+        "taxable_amount": "35,775.00",
+        "tax_rate": "0%"
+      },
+      {
+        "item_code": "WW-142",
+        "description": "FLOOR CLNR CITRUS 975ML",
+        "hsn": "3402",
+        "quantity": "72",
+        "unit": "BTL",
+        "unit_price": "168.40",
+        "discount": null,
+        "taxable_amount": "12,124.80",
+        "tax_rate": "18%"
+      }
+    ]
+  }
+}

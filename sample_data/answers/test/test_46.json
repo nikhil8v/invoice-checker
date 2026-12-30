@@ -1,0 +1,74 @@
+{
+  "file": "test_46.pdf",
+  "kind": "digital_pdf",
+  "layout": "wide",
+  "oddity": "rounded by line",
+  "mistake": null,
+  "expected": {
+    "state": "cleared",
+    "failed_checks": [],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Velmora Personal Care Agency",
+    "supplier_gstin": "27VPQZV1174F1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "VPC26270998",
+    "invoice_date": "10-08-26",
+    "order_number": "PO-2026-0446",
+    "taxable_total": "21,167.40",
+    "cgst_total": null,
+    "sgst_total": null,
+    "igst_total": "1,058.37",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.23",
+    "grand_total": "22,226.00",
+    "lines": [
+      {
+        "item_code": "CC-128",
+        "description": "SHAMPOO HERBAL 340 ML",
+        "hsn": "3305",
+        "quantity": "54",
+        "unit": "BTL",
+        "unit_price": "176.00",
+        "discount": "2.5%",
+        "taxable_amount": "9,266.40",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-121",
+        "description": "TOOTHBRUSH SOFT ADULT",
+        "hsn": "9603",
+        "quantity": "42",
+        "unit": "PCS",
+        "unit_price": "21.50",
+        "discount": null,
+        "taxable_amount": "903.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-142",
+        "description": "TALCUM POWDER ROSE 300 G",
+        "hsn": "3304",
+        "quantity": "60",
+        "unit": "PCS",
+        "unit_price": "129.00",
+        "discount": "10%",
+        "taxable_amount": "6,966.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-114",
+        "description": "TOOTHPASTE MINT 150 G",
+        "hsn": "3306",
+        "quantity": "48",
+        "unit": "PCS",
+        "unit_price": "84.00",
+        "discount": null,
+        "taxable_amount": "4,032.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

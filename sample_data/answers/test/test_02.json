@@ -1,0 +1,93 @@
+{
+  "file": "test_02.jpg",
+  "kind": "image",
+  "layout": "plain",
+  "oddity": null,
+  "mistake": {
+    "check": "unit",
+    "what": "unit without conversion",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "unit"
+    ],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Olivane Bakehouse",
+    "supplier_gstin": "29QLVZO2290T1ZQ",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "OB0426",
+    "invoice_date": "14 May 2026",
+    "order_number": "PO-2026-0402",
+    "taxable_total": "33,891.00",
+    "cgst_total": "847.28",
+    "sgst_total": "847.28",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.44",
+    "grand_total": "35,586.00",
+    "lines": [
+      {
+        "item_code": null,
+        "description": "South mixture, 400 g",
+        "hsn": "2106",
+        "quantity": "288",
+        "unit": "PKT",
+        "unit_price": "88.50",
+        "discount": null,
+        "taxable_amount": "25,488.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Orange cream wafer, 75 g",
+        "hsn": "1905",
+        "quantity": "36",
+        "unit": "PKT",
+        "unit_price": "26.00",
+        "discount": null,
+        "taxable_amount": "936.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Salted cracker, 200 g",
+        "hsn": "1905",
+        "quantity": "12",
+        "unit": "PKT",
+        "unit_price": "33.75",
+        "discount": null,
+        "taxable_amount": "405.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Fruit cake slice pack, 250 g",
+        "hsn": "1905",
+        "quantity": "84",
+        "unit": "PKT",
+        "unit_price": "78.00",
+        "discount": null,
+        "taxable_amount": "6,552.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Suji rusk, 300 g packet",
+        "hsn": "1905",
+        "quantity": "12",
+        "unit": "PKT",
+        "unit_price": "42.50",
+        "discount": null,
+        "taxable_amount": "510.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

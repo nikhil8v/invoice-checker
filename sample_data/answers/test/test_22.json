@@ -1,0 +1,85 @@
+{
+  "file": "test_22.pdf",
+  "kind": "digital_pdf",
+  "layout": "wide",
+  "oddity": "partial delivery",
+  "mistake": null,
+  "expected": {
+    "state": "cleared",
+    "failed_checks": [],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Velmora Personal Care Agency",
+    "supplier_gstin": "27VPQZV1174F1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "VPC26270686",
+    "invoice_date": "23-06-26",
+    "order_number": "PO-2026-0422",
+    "taxable_total": "6,857.24",
+    "cgst_total": null,
+    "sgst_total": null,
+    "igst_total": "490.59",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.17",
+    "grand_total": "7,348.00",
+    "lines": [
+      {
+        "item_code": "CC-114",
+        "description": "TOOTHPASTE MINT 150 G",
+        "hsn": "3306",
+        "quantity": "24",
+        "unit": "PCS",
+        "unit_price": "84.00",
+        "discount": "2.5%",
+        "taxable_amount": "1,965.60",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-142",
+        "description": "TALCUM POWDER ROSE 300 G",
+        "hsn": "3304",
+        "quantity": "10",
+        "unit": "PCS",
+        "unit_price": "129.00",
+        "discount": null,
+        "taxable_amount": "1,290.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-135",
+        "description": "HAND WASH NEEM 250 ML",
+        "hsn": "3401",
+        "quantity": "18",
+        "unit": "BTL",
+        "unit_price": "68.25",
+        "discount": "7.5%",
+        "taxable_amount": "1,136.36",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "CC-107",
+        "description": "COCONUT HAIR OIL 200 ML",
+        "hsn": "3305",
+        "quantity": "24",
+        "unit": "BTL",
+        "unit_price": "92.40",
+        "discount": null,
+        "taxable_amount": "2,217.60",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-121",
+        "description": "TOOTHBRUSH SOFT ADULT",
+        "hsn": "9603",
+        "quantity": "12",
+        "unit": "PCS",
+        "unit_price": "21.50",
+        "discount": "4%",
+        "taxable_amount": "247.68",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

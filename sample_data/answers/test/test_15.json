@@ -1,0 +1,84 @@
+{
+  "file": "test_15.jpg",
+  "kind": "image",
+  "layout": "boxed",
+  "oddity": null,
+  "mistake": {
+    "check": "required_fields",
+    "what": "bad GSTIN",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "required_fields",
+      "supplier"
+    ],
+    "notes": [
+      "A GSTIN with a wrong digit also differs from the order's supplier.",
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Neerfall Beverages",
+    "supplier_gstin": "29NRXZN6402C1Z7",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "NB-0595",
+    "invoice_date": "09.06.2026",
+    "order_number": "PO-2026-0415",
+    "taxable_total": "6,159.00",
+    "cgst_total": "598.58",
+    "sgst_total": "598.58",
+    "igst_total": null,
+    "other_charges": "180.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": "-0.16",
+    "grand_total": "7,536.00",
+    "lines": [
+      {
+        "item_code": "DD-135",
+        "description": "Tender Coconut Water 200ml",
+        "hsn": "2009",
+        "quantity": "54",
+        "unit": "PCS",
+        "unit_price": "41.00",
+        "discount": null,
+        "taxable_amount": "2,214.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-121",
+        "description": "Packaged Water 1L",
+        "hsn": "2201",
+        "quantity": "36",
+        "unit": "BTL",
+        "unit_price": "14.50",
+        "discount": null,
+        "taxable_amount": "522.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-142",
+        "description": "Cold Coffee 180ml",
+        "hsn": "2202",
+        "quantity": "30",
+        "unit": "PCS",
+        "unit_price": "32.50",
+        "discount": null,
+        "taxable_amount": "975.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-114",
+        "description": "Lemon Soda 750ml",
+        "hsn": "2202",
+        "quantity": "72",
+        "unit": "BTL",
+        "unit_price": "34.00",
+        "discount": null,
+        "taxable_amount": "2,448.00",
+        "tax_rate": "40.00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "file": "test_52.pdf",
+  "kind": "digital_pdf",
+  "layout": "busy",
+  "oddity": null,
+  "mistake": {
+    "check": "price",
+    "what": "price above",
+    "amount_difference": "501.60"
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "price"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Brindavale Wholesale Traders",
+    "supplier_gstin": "29WXYZB7716R1Z5",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "BWT-2627-1076",
+    "invoice_date": "22-Aug-2026",
+    "order_number": "PO-2026-0452",
+    "taxable_total": "16,045.65",
+    "cgst_total": "563.99",
+    "sgst_total": "563.99",
+    "igst_total": null,
+    "other_charges": "350.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": "0.37",
+    "grand_total": "17,524.00",
+    "lines": [
+      {
+        "item_code": "WW-107",
+        "description": "BASMATI RICE PREM 5KG",
+        "hsn": "1006",
+        "quantity": "12",
+        "unit": "BAG",
+        "unit_price": "592.00",
+        "discount": "5%",
+        "taxable_amount": "6,748.80",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "WW-142",
+        "description": "FLOOR CLNR CITRUS 975ML",
+        "hsn": "3402",
+        "quantity": "12",
+        "unit": "BTL",
+        "unit_price": "168.40",
+        "discount": null,
+        "taxable_amount": "2,020.80",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "WW-128",
+        "description": "TEA DUST STRONG 250GM",
+        "hsn": "0902",
+        "quantity": "72",
+        "unit": "PKT",
+        "unit_price": "109.25",
+        "discount": "7.5%",
+        "taxable_amount": "7,276.05",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

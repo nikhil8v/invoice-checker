@@ -1,0 +1,80 @@
+{
+  "file": "test_11.pdf",
+  "kind": "digital_pdf",
+  "layout": "busy",
+  "oddity": null,
+  "mistake": {
+    "check": "required_fields",
+    "what": "no invoice number",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "required_fields"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Brindavale Wholesale Traders",
+    "supplier_gstin": "29WXYZB7716R1Z5",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": null,
+    "invoice_date": "01-Jun-2026",
+    "order_number": "PO-2026-0411",
+    "taxable_total": "28,742.79",
+    "cgst_total": "1,438.03",
+    "sgst_total": "1,438.03",
+    "igst_total": null,
+    "other_charges": "350.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": "0.15",
+    "grand_total": "31,969.00",
+    "lines": [
+      {
+        "item_code": "WW-156",
+        "description": "AGARBATTI MOGRA 120 STK",
+        "hsn": "3307",
+        "quantity": "60",
+        "unit": "BOX",
+        "unit_price": "46.10",
+        "discount": "2.5%",
+        "taxable_amount": "2,696.85",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "WW-121",
+        "description": "TEA DUST STRONG 500GM",
+        "hsn": "0902",
+        "quantity": "72",
+        "unit": "PKT",
+        "unit_price": "214.75",
+        "discount": null,
+        "taxable_amount": "15,462.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "WW-149",
+        "description": "FLOOR CLNR PINE 975ML",
+        "hsn": "3402",
+        "quantity": "42",
+        "unit": "BTL",
+        "unit_price": "168.40",
+        "discount": "7.5%",
+        "taxable_amount": "6,542.34",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "WW-142",
+        "description": "FLOOR CLNR CITRUS 975ML",
+        "hsn": "3402",
+        "quantity": "24",
+        "unit": "BTL",
+        "unit_price": "168.40",
+        "discount": null,
+        "taxable_amount": "4,041.60",
+        "tax_rate": "18%"
+      }
+    ]
+  }
+}

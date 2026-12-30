@@ -1,0 +1,80 @@
+{
+  "file": "test_26.pdf",
+  "kind": "digital_pdf",
+  "layout": "classic",
+  "oddity": null,
+  "mistake": {
+    "check": "tax",
+    "what": "wrong tax",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "tax"
+    ],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Zentari Foods Distributors",
+    "supplier_gstin": "29XQVZF3105K1ZC",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "ZFD/26-27/0738",
+    "invoice_date": "01/07/2026",
+    "order_number": "PO-2026-0426",
+    "taxable_total": "30,600.00",
+    "cgst_total": "1,057.44",
+    "sgst_total": "1,057.44",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.12",
+    "grand_total": "32,715.00",
+    "lines": [
+      {
+        "item_code": "GG-149",
+        "description": "Table Salt 1 kg",
+        "hsn": "2501",
+        "quantity": "72",
+        "unit": "PCS",
+        "unit_price": "22.00",
+        "discount": null,
+        "taxable_amount": "1,584.00",
+        "tax_rate": "0%"
+      },
+      {
+        "item_code": "GG-107",
+        "description": "Toor Dal 1 kg pouch",
+        "hsn": "0713",
+        "quantity": "48",
+        "unit": "PCS",
+        "unit_price": "142.00",
+        "discount": null,
+        "taxable_amount": "6,816.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-156",
+        "description": "Sugar 5 kg bag",
+        "hsn": "1701",
+        "quantity": "78",
+        "unit": "BAG",
+        "unit_price": "228.00",
+        "discount": null,
+        "taxable_amount": "17,784.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-135",
+        "description": "Washing Powder 1 kg",
+        "hsn": "3402",
+        "quantity": "48",
+        "unit": "PCS",
+        "unit_price": "92.00",
+        "discount": null,
+        "taxable_amount": "4,416.00",
+        "tax_rate": "18%"
+      }
+    ]
+  }
+}

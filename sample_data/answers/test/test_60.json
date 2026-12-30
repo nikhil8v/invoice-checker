@@ -1,0 +1,105 @@
+{
+  "file": "test_60.pdf",
+  "kind": "digital_pdf",
+  "layout": "classic",
+  "oddity": null,
+  "mistake": {
+    "check": "duplicate",
+    "what": "duplicate",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "duplicate",
+      "quantity"
+    ],
+    "notes": [
+      "The first copy was cleared in full, so this one also bills more than was ordered."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Zentari Foods Distributors",
+    "supplier_gstin": "29XQVZF3105K1ZC",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "zfd - 26-27 - 0465",
+    "invoice_date": "20/05/2026",
+    "order_number": "PO-2026-0405",
+    "taxable_total": "18,801.00",
+    "cgst_total": "460.13",
+    "sgst_total": "460.13",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.26",
+    "grand_total": "19,721.00",
+    "lines": [
+      {
+        "item_code": "GG-142",
+        "description": "Moong Dal 500 g pouch",
+        "hsn": "0713",
+        "quantity": "54",
+        "unit": "PCS",
+        "unit_price": "71.50",
+        "discount": null,
+        "taxable_amount": "3,861.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-114",
+        "description": "Sunflower Oil 1 L",
+        "hsn": "1512",
+        "quantity": "12",
+        "unit": "PCS",
+        "unit_price": "156.50",
+        "discount": null,
+        "taxable_amount": "1,878.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-107",
+        "description": "Toor Dal 1 kg pouch",
+        "hsn": "0713",
+        "quantity": "24",
+        "unit": "PCS",
+        "unit_price": "142.00",
+        "discount": null,
+        "taxable_amount": "3,408.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-156",
+        "description": "Sugar 5 kg bag",
+        "hsn": "1701",
+        "quantity": "30",
+        "unit": "BAG",
+        "unit_price": "228.00",
+        "discount": null,
+        "taxable_amount": "6,840.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-149",
+        "description": "Table Salt 1 kg",
+        "hsn": "2501",
+        "quantity": "18",
+        "unit": "PCS",
+        "unit_price": "22.00",
+        "discount": null,
+        "taxable_amount": "396.00",
+        "tax_rate": "0%"
+      },
+      {
+        "item_code": "GG-128",
+        "description": "Glucose Biscuit 500 g",
+        "hsn": "1905",
+        "quantity": "78",
+        "unit": "PCS",
+        "unit_price": "31.00",
+        "discount": null,
+        "taxable_amount": "2,418.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "file": "test_08.jpg",
+  "kind": "image",
+  "layout": "boxed",
+  "oddity": null,
+  "mistake": null,
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Stonequill Home Supplies",
+    "supplier_gstin": "29SQHZS5583A1ZH",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "SHS/2026/0504",
+    "invoice_date": "26.05.2026",
+    "order_number": "PO-2026-0408",
+    "taxable_total": "16,728.00",
+    "cgst_total": "1,505.52",
+    "sgst_total": "1,505.52",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.04",
+    "grand_total": "19,739.00",
+    "lines": [
+      {
+        "item_code": "HH-233",
+        "description": "Door mat extra large",
+        "hsn": "5705",
+        "quantity": "48",
+        "unit": "PCS",
+        "unit_price": "175.00",
+        "discount": null,
+        "taxable_amount": "8,400.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-289",
+        "description": "Storage tin medium",
+        "hsn": "7310",
+        "quantity": "12",
+        "unit": "PCS",
+        "unit_price": "130.00",
+        "discount": null,
+        "taxable_amount": "1,560.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-408",
+        "description": "Bin liner extra large",
+        "hsn": "3923",
+        "quantity": "48",
+        "unit": "PCS",
+        "unit_price": "99.00",
+        "discount": null,
+        "taxable_amount": "4,752.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-156",
+        "description": "Plastic mug large",
+        "hsn": "3924",
+        "quantity": "48",
+        "unit": "PCS",
+        "unit_price": "42.00",
+        "discount": null,
+        "taxable_amount": "2,016.00",
+        "tax_rate": "18.00"
+      }
+    ]
+  }
+}

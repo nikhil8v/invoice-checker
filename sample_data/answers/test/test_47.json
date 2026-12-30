@@ -1,0 +1,63 @@
+{
+  "file": "test_47.pdf",
+  "kind": "digital_pdf",
+  "layout": "till",
+  "oddity": null,
+  "mistake": null,
+  "expected": {
+    "state": "cleared",
+    "failed_checks": [],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Dhavala Dairy Depot",
+    "supplier_gstin": "29DWDZD8831P1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "DD/1011",
+    "invoice_date": "12 Aug 2026",
+    "order_number": "PO-2026-0447",
+    "taxable_total": "43,215.00",
+    "cgst_total": "1,080.38",
+    "sgst_total": "1,080.38",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.24",
+    "grand_total": "45,376.00",
+    "lines": [
+      {
+        "item_code": "YY-121",
+        "description": "CHEESE SLICES 200G",
+        "hsn": "0406",
+        "quantity": "78",
+        "unit": "PKT",
+        "unit_price": "134.50",
+        "discount": null,
+        "taxable_amount": "10,491.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-135",
+        "description": "CONDENSED MILK 380G",
+        "hsn": "0402",
+        "quantity": "96",
+        "unit": "PCS",
+        "unit_price": "128.00",
+        "discount": null,
+        "taxable_amount": "12,288.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "YY-114",
+        "description": "BUTTER SALTED 500G",
+        "hsn": "0405",
+        "quantity": "78",
+        "unit": "PCS",
+        "unit_price": "262.00",
+        "discount": null,
+        "taxable_amount": "20,436.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

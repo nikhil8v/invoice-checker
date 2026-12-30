@@ -1,0 +1,63 @@
+{
+  "file": "test_54.pdf",
+  "kind": "digital_pdf",
+  "layout": "plain",
+  "oddity": "same number as last financial year",
+  "mistake": null,
+  "expected": {
+    "state": "cleared",
+    "failed_checks": [],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Olivane Bakehouse",
+    "supplier_gstin": "29QLVZO2290T1ZQ",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "OB0478",
+    "invoice_date": "09 April 2026",
+    "order_number": "PO-2026-0454",
+    "taxable_total": "4,554.00",
+    "cgst_total": "113.85",
+    "sgst_total": "113.85",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.30",
+    "grand_total": "4,782.00",
+    "lines": [
+      {
+        "item_code": null,
+        "description": "Fruit cake slice pack, 250 g",
+        "hsn": "1905",
+        "quantity": "12",
+        "unit": "PKT",
+        "unit_price": "78.00",
+        "discount": null,
+        "taxable_amount": "936.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "South mixture, 400 g",
+        "hsn": "2106",
+        "quantity": "18",
+        "unit": "PKT",
+        "unit_price": "88.50",
+        "discount": null,
+        "taxable_amount": "1,593.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": null,
+        "description": "Salted cracker, 200 g",
+        "hsn": "1905",
+        "quantity": "60",
+        "unit": "PKT",
+        "unit_price": "33.75",
+        "discount": null,
+        "taxable_amount": "2,025.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

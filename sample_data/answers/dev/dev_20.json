@@ -1,0 +1,104 @@
+{
+  "file": "dev_20.jpg",
+  "kind": "image",
+  "layout": "classic",
+  "oddity": null,
+  "mistake": {
+    "check": "quantity",
+    "what": "quantity over earlier",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "quantity"
+    ],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Pallavar Spice Mills",
+    "supplier_gstin": "33VKJZP9043D1Z1",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "PSM/0460",
+    "invoice_date": "30/05/2026",
+    "order_number": "PO-2026-0201",
+    "taxable_total": "16,474.50",
+    "cgst_total": null,
+    "sgst_total": null,
+    "igst_total": "823.73",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.23",
+    "grand_total": "17,298.00",
+    "lines": [
+      {
+        "item_code": "SS-128",
+        "description": "Black Pepper 100 g",
+        "hsn": "0904",
+        "quantity": "66",
+        "unit": "PKT",
+        "unit_price": "112.25",
+        "discount": null,
+        "taxable_amount": "7,408.50",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-142",
+        "description": "Mustard Seed 500 g",
+        "hsn": "1207",
+        "quantity": "40",
+        "unit": "PKT",
+        "unit_price": "64.75",
+        "discount": null,
+        "taxable_amount": "2,590.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-135",
+        "description": "Cumin Seed 200 g",
+        "hsn": "0909",
+        "quantity": "12",
+        "unit": "PKT",
+        "unit_price": "96.00",
+        "discount": null,
+        "taxable_amount": "1,152.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-114",
+        "description": "Turmeric Powder 200 g",
+        "hsn": "0910",
+        "quantity": "8",
+        "unit": "PKT",
+        "unit_price": "58.50",
+        "discount": null,
+        "taxable_amount": "468.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-121",
+        "description": "Coriander Seed 1 kg",
+        "hsn": "0909",
+        "quantity": "8",
+        "unit": "PKT",
+        "unit_price": "187.00",
+        "discount": null,
+        "taxable_amount": "1,496.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "SS-107",
+        "description": "Chilli Powder 500 g",
+        "hsn": "0904",
+        "quantity": "20",
+        "unit": "PKT",
+        "unit_price": "168.00",
+        "discount": null,
+        "taxable_amount": "3,360.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

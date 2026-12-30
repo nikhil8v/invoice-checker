@@ -1,0 +1,65 @@
+{
+  "file": "test_21.jpg",
+  "kind": "image",
+  "layout": "wide",
+  "oddity": "unit spelled differently",
+  "mistake": null,
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Velmora Personal Care Agency",
+    "supplier_gstin": "27VPQZV1174F1ZB",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "VPC26270673",
+    "invoice_date": "21-06-26",
+    "order_number": "PO-2026-0421",
+    "taxable_total": "14,608.20",
+    "cgst_total": null,
+    "sgst_total": null,
+    "igst_total": "730.41",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "0.39",
+    "grand_total": "15,339.00",
+    "lines": [
+      {
+        "item_code": "CC-114",
+        "description": "TOOTHPASTE MINT 150 G",
+        "hsn": "3306",
+        "quantity": "42",
+        "unit": "Nos",
+        "unit_price": "84.00",
+        "discount": "5%",
+        "taxable_amount": "3,351.60",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-128",
+        "description": "SHAMPOO HERBAL 340 ML",
+        "hsn": "3305",
+        "quantity": "60",
+        "unit": "Bottle",
+        "unit_price": "176.00",
+        "discount": null,
+        "taxable_amount": "10,560.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "CC-121",
+        "description": "TOOTHBRUSH SOFT ADULT",
+        "hsn": "9603",
+        "quantity": "36",
+        "unit": "Nos",
+        "unit_price": "21.50",
+        "discount": "10%",
+        "taxable_amount": "696.60",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

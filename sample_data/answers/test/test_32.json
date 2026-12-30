@@ -1,0 +1,76 @@
+{
+  "file": "test_32.jpg",
+  "kind": "image",
+  "layout": "boxed",
+  "oddity": "partial delivery",
+  "mistake": null,
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Neerfall Beverages",
+    "supplier_gstin": "29NRXZN6402C1ZL",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "NB-0816",
+    "invoice_date": "13.07.2026",
+    "order_number": "PO-2026-0432",
+    "taxable_total": "4,348.00",
+    "cgst_total": "160.60",
+    "sgst_total": "160.60",
+    "igst_total": null,
+    "other_charges": "180.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": "-0.20",
+    "grand_total": "4,849.00",
+    "lines": [
+      {
+        "item_code": "DD-114",
+        "description": "Lemon Soda 750ml",
+        "hsn": "2202",
+        "quantity": "6",
+        "unit": "BTL",
+        "unit_price": "34.00",
+        "discount": null,
+        "taxable_amount": "204.00",
+        "tax_rate": "40.00"
+      },
+      {
+        "item_code": "DD-121",
+        "description": "Packaged Water 1L",
+        "hsn": "2201",
+        "quantity": "12",
+        "unit": "BTL",
+        "unit_price": "14.50",
+        "discount": null,
+        "taxable_amount": "174.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-135",
+        "description": "Tender Coconut Water 200ml",
+        "hsn": "2009",
+        "quantity": "22",
+        "unit": "PCS",
+        "unit_price": "41.00",
+        "discount": null,
+        "taxable_amount": "902.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-128",
+        "description": "Orange Squash 700ml",
+        "hsn": "2106",
+        "quantity": "26",
+        "unit": "BTL",
+        "unit_price": "118.00",
+        "discount": null,
+        "taxable_amount": "3,068.00",
+        "tax_rate": "5.00"
+      }
+    ]
+  }
+}

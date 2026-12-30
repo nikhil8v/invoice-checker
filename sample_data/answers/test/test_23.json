@@ -1,0 +1,63 @@
+{
+  "file": "test_23.pdf",
+  "kind": "digital_pdf",
+  "layout": "classic",
+  "oddity": "unit spelled differently",
+  "mistake": null,
+  "expected": {
+    "state": "cleared",
+    "failed_checks": [],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Zentari Foods Distributors",
+    "supplier_gstin": "29XQVZF3105K1ZC",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "ZFD/26-27/0699",
+    "invoice_date": "25/06/2026",
+    "order_number": "PO-2026-0423",
+    "taxable_total": "28,311.00",
+    "cgst_total": "1,174.22",
+    "sgst_total": "1,174.22",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.44",
+    "grand_total": "30,659.00",
+    "lines": [
+      {
+        "item_code": "GG-135",
+        "description": "Washing Powder 1 kg",
+        "hsn": "3402",
+        "quantity": "78",
+        "unit": "Nos",
+        "unit_price": "92.00",
+        "discount": null,
+        "taxable_amount": "7,176.00",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "GG-142",
+        "description": "Moong Dal 500 g pouch",
+        "hsn": "0713",
+        "quantity": "66",
+        "unit": "Nos",
+        "unit_price": "71.50",
+        "discount": null,
+        "taxable_amount": "4,719.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "GG-156",
+        "description": "Sugar 5 kg bag",
+        "hsn": "1701",
+        "quantity": "72",
+        "unit": "Bags",
+        "unit_price": "228.00",
+        "discount": null,
+        "taxable_amount": "16,416.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}

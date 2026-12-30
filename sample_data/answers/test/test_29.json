@@ -1,0 +1,93 @@
+{
+  "file": "test_29.jpg",
+  "kind": "image",
+  "layout": "boxed",
+  "oddity": null,
+  "mistake": {
+    "check": "tax",
+    "what": "mixed tax types",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "tax"
+    ],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Stonequill Home Supplies",
+    "supplier_gstin": "29SQHZS5583A1ZH",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "SHS/2026/0777",
+    "invoice_date": "07.07.2026",
+    "order_number": "PO-2026-0429",
+    "taxable_total": "24,240.00",
+    "cgst_total": "2,181.60",
+    "sgst_total": null,
+    "igst_total": "2,181.60",
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.20",
+    "grand_total": "28,603.00",
+    "lines": [
+      {
+        "item_code": "HH-142",
+        "description": "Plastic mug small",
+        "hsn": "3924",
+        "quantity": "60",
+        "unit": "PCS",
+        "unit_price": "24.00",
+        "discount": null,
+        "taxable_amount": "1,440.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-415",
+        "description": "Bin liner jumbo",
+        "hsn": "3923",
+        "quantity": "60",
+        "unit": "PCS",
+        "unit_price": "117.00",
+        "discount": null,
+        "taxable_amount": "7,020.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-107",
+        "description": "Steel hook small",
+        "hsn": "7326",
+        "quantity": "60",
+        "unit": "PCS",
+        "unit_price": "18.00",
+        "discount": null,
+        "taxable_amount": "1,080.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-359",
+        "description": "Paper roll medium",
+        "hsn": "4818",
+        "quantity": "90",
+        "unit": "PCS",
+        "unit_price": "56.00",
+        "discount": null,
+        "taxable_amount": "5,040.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-219",
+        "description": "Door mat medium",
+        "hsn": "5705",
+        "quantity": "84",
+        "unit": "PCS",
+        "unit_price": "115.00",
+        "discount": null,
+        "taxable_amount": "9,660.00",
+        "tax_rate": "18.00"
+      }
+    ]
+  }
+}

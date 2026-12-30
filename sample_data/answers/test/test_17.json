@@ -1,0 +1,74 @@
+{
+  "file": "test_17.pdf",
+  "kind": "digital_pdf",
+  "layout": "boxed",
+  "oddity": "rounded by line",
+  "mistake": null,
+  "expected": {
+    "state": "cleared",
+    "failed_checks": [],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Stonequill Home Supplies",
+    "supplier_gstin": "29SQHZS5583A1ZH",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "SHS/2026/0621",
+    "invoice_date": "13.06.2026",
+    "order_number": "PO-2026-0417",
+    "taxable_total": "17,436.00",
+    "cgst_total": "1,569.24",
+    "sgst_total": "1,569.24",
+    "igst_total": null,
+    "other_charges": null,
+    "other_charges_tax_rate": null,
+    "round_off": "-0.48",
+    "grand_total": "20,574.00",
+    "lines": [
+      {
+        "item_code": "HH-163",
+        "description": "Plastic mug extra large",
+        "hsn": "3924",
+        "quantity": "84",
+        "unit": "PCS",
+        "unit_price": "51.00",
+        "discount": null,
+        "taxable_amount": "4,284.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-121",
+        "description": "Steel hook large",
+        "hsn": "7326",
+        "quantity": "72",
+        "unit": "PCS",
+        "unit_price": "32.00",
+        "discount": null,
+        "taxable_amount": "2,304.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-226",
+        "description": "Door mat large",
+        "hsn": "5705",
+        "quantity": "42",
+        "unit": "PCS",
+        "unit_price": "145.00",
+        "discount": null,
+        "taxable_amount": "6,090.00",
+        "tax_rate": "18.00"
+      },
+      {
+        "item_code": "HH-268",
+        "description": "Hand brush extra large",
+        "hsn": "9603",
+        "quantity": "78",
+        "unit": "PCS",
+        "unit_price": "61.00",
+        "discount": null,
+        "taxable_amount": "4,758.00",
+        "tax_rate": "18.00"
+      }
+    ]
+  }
+}

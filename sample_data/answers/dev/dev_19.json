@@ -1,0 +1,93 @@
+{
+  "file": "dev_19.jpg",
+  "kind": "image",
+  "layout": "boxed",
+  "oddity": null,
+  "mistake": {
+    "check": "order_found",
+    "what": "unknown order",
+    "amount_difference": null
+  },
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "order_found"
+    ],
+    "notes": [
+      "A photo always goes to a person."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Neerfall Beverages",
+    "supplier_gstin": "29NRXZN6402C1ZL",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "NB-0447",
+    "invoice_date": "28.05.2026",
+    "order_number": "PO-2026-9990",
+    "taxable_total": "11,631.00",
+    "cgst_total": "735.38",
+    "sgst_total": "735.38",
+    "igst_total": null,
+    "other_charges": "180.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": "0.24",
+    "grand_total": "13,282.00",
+    "lines": [
+      {
+        "item_code": "DD-107",
+        "description": "Mango Fruit Drink 1L",
+        "hsn": "2202",
+        "quantity": "12",
+        "unit": "BTL",
+        "unit_price": "62.00",
+        "discount": null,
+        "taxable_amount": "744.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-142",
+        "description": "Cold Coffee 180ml",
+        "hsn": "2202",
+        "quantity": "12",
+        "unit": "PCS",
+        "unit_price": "32.50",
+        "discount": null,
+        "taxable_amount": "390.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-128",
+        "description": "Orange Squash 700ml",
+        "hsn": "2106",
+        "quantity": "66",
+        "unit": "BTL",
+        "unit_price": "118.00",
+        "discount": null,
+        "taxable_amount": "7,788.00",
+        "tax_rate": "5.00"
+      },
+      {
+        "item_code": "DD-114",
+        "description": "Lemon Soda 750ml",
+        "hsn": "2202",
+        "quantity": "72",
+        "unit": "BTL",
+        "unit_price": "34.00",
+        "discount": null,
+        "taxable_amount": "2,448.00",
+        "tax_rate": "40.00"
+      },
+      {
+        "item_code": "DD-121",
+        "description": "Packaged Water 1L",
+        "hsn": "2201",
+        "quantity": "18",
+        "unit": "BTL",
+        "unit_price": "14.50",
+        "discount": null,
+        "taxable_amount": "261.00",
+        "tax_rate": "5.00"
+      }
+    ]
+  }
+}

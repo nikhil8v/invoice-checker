@@ -1,0 +1,78 @@
+{
+  "file": "test_43.pdf",
+  "kind": "digital_pdf",
+  "layout": "busy",
+  "oddity": "unconfirmed wording",
+  "mistake": null,
+  "expected": {
+    "state": "needs_review",
+    "failed_checks": [
+      "item"
+    ],
+    "notes": [
+      "Nobody has confirmed this wording yet."
+    ]
+  },
+  "printed": {
+    "supplier_name": "Brindavale Wholesale Traders",
+    "supplier_gstin": "29WXYZB7716R1Z5",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "BWT-2627-0959",
+    "invoice_date": "04-Aug-2026",
+    "order_number": "PO-2026-0443",
+    "taxable_total": "94,182.29",
+    "cgst_total": "1,573.35",
+    "sgst_total": "1,573.35",
+    "igst_total": null,
+    "other_charges": "350.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": "0.01",
+    "grand_total": "97,679.00",
+    "lines": [
+      {
+        "item_code": null,
+        "description": "MOGRA INCENSE 120S",
+        "hsn": "3307",
+        "quantity": "42",
+        "unit": "BOX",
+        "unit_price": "46.10",
+        "discount": "7.5%",
+        "taxable_amount": "1,790.99",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "WW-107",
+        "description": "BASMATI RICE PREM 5KG",
+        "hsn": "1006",
+        "quantity": "96",
+        "unit": "BAG",
+        "unit_price": "548.00",
+        "discount": null,
+        "taxable_amount": "52,608.00",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "WW-114",
+        "description": "SONA MASOORI 25KG",
+        "hsn": "1006",
+        "quantity": "30",
+        "unit": "BAG",
+        "unit_price": "1,325.00",
+        "discount": "5%",
+        "taxable_amount": "37,762.50",
+        "tax_rate": "0%"
+      },
+      {
+        "item_code": "WW-142",
+        "description": "FLOOR CLNR CITRUS 975ML",
+        "hsn": "3402",
+        "quantity": "12",
+        "unit": "BTL",
+        "unit_price": "168.40",
+        "discount": null,
+        "taxable_amount": "2,020.80",
+        "tax_rate": "18%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "file": "test_01.pdf",
+  "kind": "digital_pdf",
+  "layout": "busy",
+  "oddity": null,
+  "mistake": null,
+  "expected": {
+    "state": "cleared",
+    "failed_checks": [],
+    "notes": []
+  },
+  "printed": {
+    "supplier_name": "Brindavale Wholesale Traders",
+    "supplier_gstin": "29WXYZB7716R1Z5",
+    "buyer_gstin": "29QRTZK4821M1Z1",
+    "invoice_number": "BWT-2627-0413",
+    "invoice_date": "12-May-2026",
+    "order_number": "PO-2026-0401",
+    "taxable_total": "84,643.68",
+    "cgst_total": "800.59",
+    "sgst_total": "800.59",
+    "igst_total": null,
+    "other_charges": "350.00",
+    "other_charges_tax_rate": "18%",
+    "round_off": "0.14",
+    "grand_total": "86,595.00",
+    "lines": [
+      {
+        "item_code": "WW-142",
+        "description": "FLOOR CLNR CITRUS 975ML",
+        "hsn": "3402",
+        "quantity": "24",
+        "unit": "BTL",
+        "unit_price": "168.40",
+        "discount": "7.5%",
+        "taxable_amount": "3,738.48",
+        "tax_rate": "18%"
+      },
+      {
+        "item_code": "WW-114",
+        "description": "SONA MASOORI 25KG",
+        "hsn": "1006",
+        "quantity": "48",
+        "unit": "BAG",
+        "unit_price": "1,325.00",
+        "discount": null,
+        "taxable_amount": "63,600.00",
+        "tax_rate": "0%"
+      },
+      {
+        "item_code": "WW-135",
+        "description": "TOILET SOAP SANDAL 4X100GM",
+        "hsn": "3401",
+        "quantity": "72",
+        "unit": "PKT",
+        "unit_price": "138.00",
+        "discount": "5%",
+        "taxable_amount": "9,439.20",
+        "tax_rate": "5%"
+      },
+      {
+        "item_code": "WW-128",
+        "description": "TEA DUST STRONG 250GM",
+        "hsn": "0902",
+        "quantity": "72",
+        "unit": "PKT",
+        "unit_price": "109.25",
+        "discount": null,
+        "taxable_amount": "7,866.00",
+        "tax_rate": "5%"
+      }
+    ]
+  }
+}
